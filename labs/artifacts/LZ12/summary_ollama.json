@@ -1,0 +1,11 @@
+{
+  "model": "qwen2.5:3b",
+  "prompt_version": "classification-v1",
+  "total": 30,
+  "correct": 22,
+  "accuracy": 0.7333,
+  "errors": 0,
+  "input_tokens_total": 4618,
+  "output_tokens_total": 200,
+  "avg_latency_seconds": 0.772
+}
