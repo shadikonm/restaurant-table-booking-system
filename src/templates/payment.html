@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TABLE — Депозит за бронь №{{ reservation['id'] }}</title>
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/preferences.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/pay2026.css') }}">
+<script src="{{ url_for('static', filename='js/security.js') }}"></script>
+</head>
+<body class="pay2" data-rid="{{ reservation['id'] }}"
+      data-state-url="{{ url_for('table_pay.api_state', rid=reservation['id']) }}"
+      data-split-url="{{ url_for('table_pay.api_split', rid=reservation['id']) }}"
+      data-seconds="{{ seconds_left if seconds_left is not none else '' }}">
+<header class="p2-header">
+  <a href="{{ url_for('home') }}" class="p2-logo">TABLE</a>
+  <span class="p2-secure"><i></i>Защищённая демо-оплата</span>
+  <a href="{{ url_for('account') }}" class="p2-back">Личный кабинет</a>
+</header>
+
+<main class="p2-layout">
+  <aside class="p2-summary">
+    <p class="p2-eyebrow">Бронь №{{ reservation['id'] }}</p>
+    <h1>Депозит за столик</h1>
+    <p class="p2-muted">Депозит закрепляет стол за вами и полностью засчитывается в счёт ужина.</p>
+
+    <div class="p2-ticket">
+      <div><span>Стол</span><b>№{{ reservation['table_number'] }}</b></div>
+      <div><span>Гостей</span><b>{{ reservation['guests'] }}</b></div>
+      <div><span>Дата</span><b>{{ reservation['reservation_date'] }}</b></div>
+      <div><span>Время</span><b>{{ reservation['reservation_time'] }}</b></div>
+    </div>
+
+    <ul class="p2-reasons">
+      {% if reservation['guests'] > 4 %}<li>Компания от 5 гостей</li>{% endif %}
+      {% if preorder_total > 0 %}<li>Есть предзаказ блюд</li>{% endif %}
+      {% if (reservation['guests'] == 4 and table_capacity == 6) or (reservation['guests'] in [1, 2] and table_capacity > 2) %}<li>Выбран стол больше компании</li>{% endif %}
+    </ul>
+
+    <div class="p2-breakdown">
+      <div><span>Депозит</span><b>{{ '{:,}'.format(amount).replace(',', ' ') }} ₸</b></div>
+      {% if preorder_total > 0 %}
+      <div><span>Предзаказ блюд</span><b>{{ '{:,}'.format(preorder_total).replace(',', ' ') }} ₸</b></div>
+      <div class="p2-credit"><span>Депозит в счёт предзаказа</span><b>− {{ '{:,}'.format([amount, preorder_total]|min).replace(',', ' ') }} ₸</b></div>
+      <div class="p2-total"><span>Останется оплатить на месте</span><b>{{ '{:,}'.format([preorder_total - amount, 0]|max).replace(',', ' ') }} ₸</b></div>
+      {% else %}
+      <div class="p2-credit"><span>Засчитается в счёт</span><b>100 %</b></div>
+      {% endif %}
+    </div>
+
+    <div class="p2-timer" id="timer" hidden>
+      <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" class="track"/><circle cx="22" cy="22" r="19" class="bar" id="timerBar"/></svg>
+      <div><b id="timerText">15:00</b><span>стол держится за вами — оплатите до конца таймера</span></div>
+    </div>
+    <p class="p2-demo">Демонстрационный режим: деньги не списываются, данные настоящих карт не принимаются.</p>
+  </aside>
+
+  <section class="p2-main">
+    {% if error %}<p class="p2-error" role="alert">{{ error }}</p>{% endif %}
+    <div class="p2-tabs" role="tablist">
+      <button type="button" role="tab" class="active" data-tab="qr" aria-selected="true">📱 QR с телефона</button>
+      <button type="button" role="tab" data-tab="card" aria-selected="false">💳 Тестовая карта</button>
+    </div>
+
+    <div class="p2-panel" id="panel-qr">
+      <div class="p2-split">
+        <span>Кто платит</span>
+        <div class="p2-chips" id="splitChips"></div>
+      </div>
+      <div class="p2-progress"><div id="progressBar"></div></div>
+      <p class="p2-progress-text" id="progressText">Оплачено 0 из {{ '{:,}'.format(amount).replace(',', ' ') }} ₸</p>
+      <div class="p2-qr-grid" id="qrGrid"><div class="p2-skeleton"></div></div>
+      <div class="p2-howto" id="howto">
+        <b>Как оплатить</b>
+        <ol><li>Откройте камеру телефона и наведите на QR.</li><li>Нажмите на ссылку — откроется TABLE Pay.</li><li>Подтвердите оплату — эта страница обновится сама.</li></ol>
+      </div>
+      <div class="p2-warn" id="lanWarn" hidden>
+        <b>Телефон не откроет эту ссылку.</b> Сайт запущен только для этого компьютера. Запустите его с <code>HOST=0.0.0.0</code>,
+        подключите телефон к той же Wi-Fi сети и разрешите Python доступ в брандмауэре. Пока можно проверить оплату здесь:
+        <a href="#" id="localLink" target="_blank" rel="noopener">открыть TABLE Pay в новой вкладке</a>.
+      </div>
+      <p class="p2-small">Не сканируется? <a href="#" id="localLink2" target="_blank" rel="noopener">Откройте оплату на этом устройстве</a>.</p>
+    </div>
+
+    <div class="p2-panel" id="panel-card" hidden>
+      <div class="p2-card-visual" id="cardVisual">
+        <div class="chip"></div><span class="brand" id="cardBrand">TEST</span>
+        <div class="num" id="cardNumView">•••• •••• •••• ••••</div>
+        <div class="row"><span id="cardNameView">ИМЯ ФАМИЛИЯ</span><span id="cardExpView">MM/YY</span></div>
+      </div>
+      <form method="POST" id="cardForm" novalidate>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="payment_method" value="card">
+        <input type="hidden" id="demoCardConfirmed" name="demo_card_confirmed" value="">
+        <label for="cardNumber">Номер карты</label>
+        <input id="cardNumber" inputmode="numeric" autocomplete="off" placeholder="4242 4242 4242 4242" maxlength="19">
+        <label for="cardName">Имя на карте</label>
+        <input id="cardName" autocomplete="off" placeholder="AIDANA SERIKOVA" maxlength="26">
+        <div class="p2-row">
+          <div><label for="cardExpiry">Срок</label><input id="cardExpiry" inputmode="numeric" autocomplete="off" placeholder="12/30" maxlength="5"></div>
+          <div><label for="cardCvv">CVC</label><input id="cardCvv" inputmode="numeric" autocomplete="off" placeholder="123" maxlength="3"></div>
+        </div>
+        <p class="p2-error" id="cardError" role="alert" hidden></p>
+        <button type="submit" class="p2-pay" id="cardPay">Оплатить {{ '{:,}'.format(amount).replace(',', ' ') }} ₸</button>
+      </form>
+      <details class="p2-testcards"><summary>Тестовые карты</summary>
+        <p><code>4242 4242 4242 4242</code> — успешная оплата</p>
+        <p><code>4000 0000 0000 0002</code> — банк отклоняет (проверка ошибки)</p>
+        <p>Срок — любая будущая дата, CVC — любые 3 цифры. Номер настоящей карты сайт не отправляет на сервер.</p>
+      </details>
+    </div>
+
+    <div class="p2-expired" id="expiredBox" hidden>
+      <b>Время на оплату истекло</b>
+      <p>Стол освобождён. Выберите время заново — это займёт минуту.</p>
+      <a class="p2-pay" href="{{ url_for('home') }}#booking">Забронировать снова</a>
+    </div>
+  </section>
+</main>
+
+<div class="p2-overlay" id="paidOverlay" hidden>
+  <canvas id="confetti"></canvas>
+  <div class="p2-paid-card">
+    <div class="p2-check"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-17"/></svg></div>
+    <h2>Оплачено!</h2>
+    <p id="paidText">Бронь подтверждена. Открываем чек…</p>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='js/confetti.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/payment.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/preferences.js') }}" defer></script>
+</body>
+</html>

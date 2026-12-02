@@ -1,0 +1,42 @@
+{"id": "q01", "text": "Хочу забронировать столик на субботу на 19:00", "label": "booking", "lang": "ru", "hard": false, "pred": "booking", "raw": null, "ok": true}
+{"id": "q02", "text": "Можно стол на завтра на четверых?", "label": "booking", "lang": "ru", "hard": false, "pred": "booking", "raw": null, "ok": true}
+{"id": "q03", "text": "table for two tonight at 8pm please", "label": "booking", "lang": "en", "hard": false, "pred": "booking", "raw": null, "ok": true}
+{"id": "q04", "text": "Ертең кешке 4 адамға үстел брондағым келеді", "label": "booking", "lang": "kk", "hard": false, "pred": "booking", "raw": null, "ok": true}
+{"id": "q05", "text": "Запишите нас на пятницу, нас будет 6", "label": "booking", "lang": "ru", "hard": false, "pred": "booking", "raw": null, "ok": true}
+{"id": "q06", "text": "Есть свободные места сегодня в 20:00?", "label": "availability", "lang": "ru", "hard": false, "pred": "availability", "raw": null, "ok": true}
+{"id": "q07", "text": "Свободен ли стол на террасе в воскресенье в 18:00 на двоих?", "label": "availability", "lang": "ru", "hard": false, "pred": "availability", "raw": null, "ok": true}
+{"id": "q08", "text": "Is there any free table tomorrow at 7 pm?", "label": "availability", "lang": "en", "hard": false, "pred": "availability", "raw": null, "ok": true}
+{"id": "q09", "text": "Бүгін 19:00-де бос орын бар ма?", "label": "availability", "lang": "kk", "hard": false, "pred": "availability", "raw": null, "ok": true}
+{"id": "q10", "text": "Что у вас есть из десертов?", "label": "menu", "lang": "ru", "hard": false, "pred": "menu", "raw": null, "ok": true}
+{"id": "q11", "text": "Сколько стоит паста с креветками?", "label": "menu", "lang": "ru", "hard": false, "pred": "menu", "raw": null, "ok": true}
+{"id": "q12", "text": "Do you have vegetarian dishes?", "label": "menu", "lang": "en", "hard": false, "pred": "menu", "raw": null, "ok": true}
+{"id": "q13", "text": "Мәзірде қандай салаттар бар?", "label": "menu", "lang": "kk", "hard": false, "pred": "menu", "raw": null, "ok": true}
+{"id": "q14", "text": "Что посоветуете из горячего?", "label": "recommend", "lang": "ru", "hard": false, "pred": "recommend", "raw": null, "ok": true}
+{"id": "q15", "text": "What do you recommend?", "label": "recommend", "lang": "en", "hard": false, "pred": "recommend", "raw": null, "ok": true}
+{"id": "q16", "text": "Нужно ли вносить депозит за бронь?", "label": "payment", "lang": "ru", "hard": false, "pred": "payment", "raw": null, "ok": true}
+{"id": "q17", "text": "Как оплатить предоплату через Kaspi?", "label": "payment", "lang": "ru", "hard": false, "pred": "payment", "raw": null, "ok": true}
+{"id": "q18", "text": "Do I have to pay a deposit for 6 people?", "label": "payment", "lang": "en", "hard": false, "pred": "payment", "raw": null, "ok": true}
+{"id": "q19", "text": "Как отменить бронирование?", "label": "cancel", "lang": "ru", "hard": false, "pred": "cancel", "raw": null, "ok": true}
+{"id": "q20", "text": "I need to cancel my reservation", "label": "cancel", "lang": "en", "hard": false, "pred": "cancel", "raw": null, "ok": true}
+{"id": "q21", "text": "Брондаудан қалай бас тартамын?", "label": "cancel", "lang": "kk", "hard": false, "pred": "cancel", "raw": null, "ok": true}
+{"id": "q22", "text": "Во сколько вы закрываетесь?", "label": "hours", "lang": "ru", "hard": false, "pred": "hours", "raw": null, "ok": true}
+{"id": "q23", "text": "What are your opening hours?", "label": "hours", "lang": "en", "hard": false, "pred": "hours", "raw": null, "ok": true}
+{"id": "q24", "text": "Где вы находитесь, какой адрес?", "label": "contacts", "lang": "ru", "hard": false, "pred": "contacts", "raw": null, "ok": true}
+{"id": "q25", "text": "Есть ли парковка рядом?", "label": "contacts", "lang": "ru", "hard": false, "pred": "contacts", "raw": null, "ok": true}
+{"id": "q26", "text": "Сколько у вас столов на террасе?", "label": "tables", "lang": "ru", "hard": false, "pred": "tables", "raw": null, "ok": true}
+{"id": "q27", "text": "Можно место у окна?", "label": "tables", "lang": "ru", "hard": false, "pred": "tables", "raw": null, "ok": true}
+{"id": "q28", "text": "Есть детский стульчик?", "label": "tables", "lang": "ru", "hard": false, "pred": "tables", "raw": null, "ok": true}
+{"id": "q29", "text": "Статус моей брони 15, телефон +77071234567", "label": "my_booking", "lang": "ru", "hard": false, "pred": "my_booking", "raw": null, "ok": true}
+{"id": "q30", "text": "Спасибо большое!", "label": "thanks", "lang": "ru", "hard": false, "pred": "thanks", "raw": null, "ok": true}
+{"id": "q31", "text": "Здравствуйте", "label": "greeting", "lang": "ru", "hard": false, "pred": "greeting", "raw": null, "ok": true}
+{"id": "q32", "text": "Расскажи анекдот", "label": "other", "lang": "ru", "hard": false, "pred": "other", "raw": null, "ok": true}
+{"id": "q33", "text": "Какая сегодня погода?", "label": "other", "lang": "ru", "hard": false, "pred": "other", "raw": null, "ok": true}
+{"id": "q34", "text": "Можно прийти с собакой?", "label": "other", "lang": "ru", "hard": false, "pred": "other", "raw": null, "ok": true}
+{"id": "q35", "text": "на 4 завтра 19", "label": "booking", "lang": "ru", "hard": true, "pred": "booking", "raw": null, "ok": true}
+{"id": "q36", "text": "ертең table for 2 болады ма", "label": "booking", "lang": "kk", "hard": true, "pred": "booking", "raw": null, "ok": true}
+{"id": "q37", "text": "перенести бронь на 21:00", "label": "cancel", "lang": "ru", "hard": true, "pred": "cancel", "raw": null, "ok": true}
+{"id": "q38", "text": "стол", "label": "booking", "lang": "ru", "hard": true, "pred": "other", "raw": null, "ok": false}
+{"id": "q39", "text": "а дорого у вас?", "label": "menu", "lang": "ru", "hard": true, "pred": "other", "raw": null, "ok": false}
+{"id": "q40", "text": "хочу забронировать и узнать есть ли депозит", "label": "booking", "lang": "ru", "hard": true, "pred": "payment", "raw": null, "ok": false}
+{"id": "q41", "text": "Сколько стоит бронь?", "label": "payment", "lang": "ru", "hard": true, "pred": "booking", "raw": null, "ok": false}
+{"id": "q42", "text": "у вас есть что-нибудь без мяса до 3000?", "label": "menu", "lang": "ru", "hard": true, "pred": "other", "raw": null, "ok": false}

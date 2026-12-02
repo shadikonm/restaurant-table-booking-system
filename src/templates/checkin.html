@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TABLE — Проверка брони №{{ r['id'] }}</title>
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/pay2026.css') }}">
+</head>
+<body class="tpay">
+<div class="tp-shell">
+  <header class="tp-top"><span class="tp-brand"><i>T</i>TABLE · вход гостя</span></header>
+  <section class="tp-screen show">
+    <div class="tp-merchant"><i>T</i><div><b>Бронь №{{ r['id'] }} · {{ first_name }}</b><span>{{ r['reservation_date'] }} в {{ r['reservation_time'] }}</span></div></div>
+    {% set labels = {'confirmed':'Подтверждена','arrived':'Гость пришёл','completed':'Завершена','cancelled':'Отменена','pending_payment':'Ожидает депозит'} %}
+    <p class="tp-status st-{{ r['status'] }}">{{ labels.get(r['status'], r['status']) }}</p>
+    <dl class="tp-details">
+      <div><dt>Стол</dt><dd>№{{ r['table_number'] }}</dd></div>
+      <div><dt>Гостей</dt><dd>{{ r['guests'] }}</dd></div>
+      <div><dt>Депозит</dt><dd>{{ 'оплачен' if r['payment_status'] == 'paid' else 'не требуется' if r['payment_status'] == 'unpaid' and r['status'] != 'pending_payment' else 'не оплачен' }}</dd></div>
+    </dl>
+    {% if message %}<p class="tp-ok">{{ message }}</p>{% endif %}
+    {% if is_admin and r['status'] == 'confirmed' %}
+      <form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="tp-btn" type="submit"><span>Отметить приход гостя</span></button></form>
+    {% elif not is_admin %}
+      <p class="tp-note">Отметить приход может администратор: войдите в админ-панель на этом устройстве и отсканируйте код снова.</p>
+    {% endif %}
+  </section>
+</div>
+</body>
+</html>

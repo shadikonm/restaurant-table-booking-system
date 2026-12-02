@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16130f">
+<title>TABLE Pay · демо</title>
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/pay2026.css') }}">
+<script src="{{ url_for('static', filename='js/security.js') }}"></script>
+</head>
+<body class="tpay" data-confirm="{{ url_for('table_pay.mobile_confirm', token=token) }}"
+      data-decline="{{ url_for('table_pay.mobile_decline', token=token) }}" data-seconds="{{ seconds_left if seconds_left is not none else '' }}">
+<div class="tp-shell">
+  <header class="tp-top"><span class="tp-brand"><i>T</i>TABLE Pay</span><span class="tp-demo">ДЕМО</span></header>
+
+  {% set amount_txt = '{:,}'.format(part['amount']).replace(',', ' ') %}
+  {% if part['status'] == 'paid' or r['payment_status'] == 'paid' %}
+    <section class="tp-screen tp-done show">
+      <div class="p2-check big"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-17"/></svg></div>
+      <h1>Уже оплачено</h1><p>Бронь №{{ r['id'] }} подтверждена. Можно закрыть страницу.</p>
+    </section>
+  {% elif r['status'] != 'pending_payment' or part['status'] in ('cancelled', 'declined') %}
+    <section class="tp-screen tp-fail show">
+      <div class="tp-x">!</div>
+      <h1>Ссылка не действует</h1>
+      <p>{% if r['status'] == 'cancelled' %}Время на оплату истекло, стол освобождён.{% else %}Отсканируйте новый QR на экране компьютера.{% endif %}</p>
+    </section>
+  {% else %}
+    <section class="tp-screen tp-pay show" id="payScreen">
+      <div class="tp-merchant"><i>T</i><div><b>Ресторан TABLE</b><span>Депозит за бронь №{{ r['id'] }}</span></div></div>
+      <div class="tp-amount"><small>{% if part['parts_total'] > 1 %}Ваша часть {{ part['part_no'] }} из {{ part['parts_total'] }}{% else %}К оплате{% endif %}</small><strong>{{ amount_txt }} ₸</strong></div>
+      <dl class="tp-details">
+        <div><dt>Дата</dt><dd>{{ r['reservation_date'] }}</dd></div>
+        <div><dt>Время</dt><dd>{{ r['reservation_time'] }}</dd></div>
+        <div><dt>Стол</dt><dd>№{{ r['table_number'] }} · {{ r['guests'] }} гост.</dd></div>
+        {% if preorder_total > 0 %}<div><dt>Предзаказ</dt><dd>{{ '{:,}'.format(preorder_total).replace(',', ' ') }} ₸</dd></div>{% endif %}
+      </dl>
+      <div class="tp-methods" role="radiogroup" aria-label="Способ оплаты">
+        <label><input type="radio" name="m" value="card" checked><span><b>💳 Карта •••• 4242</b><small>тестовая</small></span></label>
+        <label><input type="radio" name="m" value="wallet"><span><b>📲 Кошелёк телефона</b><small>демо</small></span></label>
+      </div>
+      <p class="tp-timer" id="tpTimer" hidden>Стол держится ещё <b id="tpLeft">15:00</b></p>
+      <button class="tp-btn" id="payBtn" type="button"><span>Оплатить {{ amount_txt }} ₸</span></button>
+      <button class="tp-link" id="declineBtn" type="button">Отказаться</button>
+      <p class="tp-note">Демонстрация: деньги не списываются.</p>
+    </section>
+    <section class="tp-screen tp-done" id="doneScreen">
+      <div class="p2-check big"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-17"/></svg></div>
+      <h1>Оплачено</h1>
+      <p class="tp-sum">{{ amount_txt }} ₸</p>
+      <p>Чек <b id="receiptNo">—</b> · бронь №{{ r['id'] }}</p>
+      <p class="tp-note" id="doneNote">Страница на компьютере обновилась сама. Можно закрыть эту вкладку.</p>
+    </section>
+    <section class="tp-screen tp-fail" id="failScreen">
+      <div class="tp-x">!</div><h1 id="failTitle">Оплата не прошла</h1><p id="failText"></p>
+    </section>
+  {% endif %}
+</div>
+<script src="{{ url_for('static', filename='js/pay_mobile.js') }}" defer></script>
+</body>
+</html>

@@ -19,3 +19,8 @@ logs/reminders.log
 .venv/
 .ruff_cache/
 reports/tests.xml
+
+/src/logs/
+/src/backups/
+.coverage
+coverage.xml

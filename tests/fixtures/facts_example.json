@@ -1,0 +1,4 @@
+{"period": "2026-11-16 — 2026-11-22", "closed_count": 3, "closed": [{"number": 41, "title": "US-07 Кнопка оплаты в кабинете для брони «ожидает оплаты»"}, {"number": 44, "title": "TECH Валидация времени брони 12:00–22:00 на сервере"}, {"number": 45, "title": "RISK-03 Убрать restaurant.db с ПД из репозитория"}],
+ "in_progress_count": 2, "in_progress": [{"number": 47, "title": "US-20 Помощник понимает «завтра в 7 вечера»"}, {"number": 48, "title": "TECH k6-сценарий для НФТ-01"}],
+ "blocked_count": 1, "blocked": [{"number": 39, "title": "Домен и стенд: ждём решения заказчика по хостингу"}],
+ "stale_in_progress_over_3_days": [{"number": 48, "title": "TECH k6-сценарий для НФТ-01"}], "open_total": 14, "deploys_success": 4, "deploys_failed": 1}

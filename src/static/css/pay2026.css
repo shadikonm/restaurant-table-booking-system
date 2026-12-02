@@ -1,0 +1,159 @@
+/* TABLE Pay 2026 — страница оплаты, мобильная оплата, чек, отметка прихода */
+:root{--ink:#221d17;--muted:#776d61;--gold:#a8804f;--gold2:#d3a86f;--cream:#f7f1e8;--card:#fffdf9;--line:#e9dfd1;--green:#2f6b4f;--red:#b5452f;--r:20px;--sh:0 20px 60px rgba(55,38,18,.12)}
+html[data-theme="dark"]{--ink:#f1ebe2;--muted:#b3aa9e;--cream:#16181a;--card:#212528;--line:#353b40;--sh:0 20px 60px rgba(0,0,0,.4)}
+*{box-sizing:border-box}
+body.pay2{margin:0;min-height:100vh;background:radial-gradient(1200px 500px at 85% -10%,rgba(211,168,111,.25),transparent 60%),var(--cream);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Roboto,Arial,sans-serif}
+.p2-header{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1180px;margin:0 auto;padding:22px 24px}
+.p2-logo{font:400 24px Georgia,serif;letter-spacing:7px;color:var(--ink);text-decoration:none}
+.p2-secure{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.p2-secure i{width:8px;height:8px;border-radius:50%;background:#4cbf7a;box-shadow:0 0 0 4px rgba(76,191,122,.18)}
+.p2-back{color:var(--ink);text-decoration:none;font-size:14px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.p2-layout{max-width:1180px;margin:0 auto 60px;padding:0 24px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:28px;align-items:start}
+.p2-summary,.p2-main{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--sh);padding:30px}
+.p2-summary{position:sticky;top:20px}
+.p2-eyebrow{margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold)}
+.p2-summary h1,.s2-hero h1{font:400 34px/1.15 Georgia,serif;margin:0 0 8px}
+.p2-muted{color:var(--muted);margin:0 0 20px}
+.p2-ticket{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.p2-ticket div{background:var(--card);padding:12px 14px}
+.p2-ticket span,.s2-grid span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted)}
+.p2-ticket b{font-size:17px}
+.p2-reasons{list-style:none;padding:0;margin:16px 0;display:flex;flex-wrap:wrap;gap:8px}
+.p2-reasons li{font-size:12.5px;padding:6px 11px;border-radius:999px;background:rgba(168,128,79,.12);color:var(--gold)}
+.p2-reasons:empty{display:none}
+.p2-breakdown{border-top:1px dashed var(--line);padding-top:14px;margin-top:6px}
+.p2-breakdown div{display:flex;justify-content:space-between;padding:6px 0;font-size:14.5px}
+.p2-breakdown .p2-credit{color:var(--green)}
+.p2-breakdown .p2-total{border-top:1px solid var(--line);margin-top:6px;padding-top:10px;font-size:16px}
+.p2-timer{display:flex;align-items:center;gap:14px;margin-top:18px;padding:14px;border-radius:16px;background:rgba(47,107,79,.08)}
+.p2-timer svg{width:46px;height:46px;transform:rotate(-90deg)}
+.p2-timer circle{fill:none;stroke-width:4}
+.p2-timer .track{stroke:var(--line)}.p2-timer .bar{stroke:var(--green);stroke-linecap:round;transition:stroke-dashoffset 1s linear}
+.p2-timer b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.p2-timer span{font-size:12.5px;color:var(--muted)}
+.p2-timer.low{background:rgba(181,69,47,.08)}.p2-timer.low .bar{stroke:var(--red)}.p2-timer.low b{color:var(--red)}
+.p2-demo{font-size:12px;color:var(--muted);margin:16px 0 0;padding-left:10px;border-left:3px solid var(--gold2)}
+.p2-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;background:var(--cream);border-radius:16px;margin-bottom:22px}
+.p2-tabs button{border:0;border-radius:12px;padding:12px;font-weight:600;font-size:14.5px;font-family:inherit;color:var(--muted);background:transparent;cursor:pointer}
+.p2-tabs button.active{background:var(--card);color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.p2-split{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:14px}
+.p2-split>span{font-size:13px;color:var(--muted)}
+.p2-chips{display:flex;flex-wrap:wrap;gap:6px}
+.p2-chips button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;cursor:pointer;transition:.15s}
+.p2-chips button.active{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.p2-progress{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.p2-progress div{height:100%;width:0;background:linear-gradient(90deg,var(--green),#55a07a);transition:width .6s ease}
+.p2-progress-text{font-size:13px;color:var(--muted);margin:8px 0 16px}
+.p2-qr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.p2-qr{position:relative;border:1px solid var(--line);border-radius:20px;padding:14px;background:#fff;color:#221d17;text-align:center;transition:.25s}
+.p2-qr .qr-box{display:grid;place-items:center;min-height:200px}
+.p2-qr .qr-box svg{width:100%;max-width:200px;height:auto}
+.p2-qr .qr-meta{display:flex;justify-content:space-between;font-size:14px;margin-top:6px}
+.p2-qr .badge{position:absolute;top:10px;right:10px;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;background:#f1ebe2;color:#776d61}
+.p2-qr.st-scan{border-color:#3f6fb5;box-shadow:0 0 0 4px rgba(63,111,181,.15);animation:pulse 1.6s infinite}
+.p2-qr.st-scan .badge{background:#3f6fb5;color:#fff}
+.p2-qr.st-paid{border-color:var(--green)}.p2-qr.st-paid .badge{background:var(--green);color:#fff}
+.p2-qr.st-decl .badge{background:var(--red);color:#fff}
+.qr-paid{width:120px;height:120px;border-radius:50%;display:grid;place-items:center;font-size:60px;color:#fff;background:var(--green);animation:pop .4s ease}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(63,111,181,.06)}}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.p2-skeleton{height:250px;border-radius:20px;background:linear-gradient(90deg,var(--line),var(--cream),var(--line));background-size:200% 100%;animation:sk 1.2s infinite}
+@keyframes sk{to{background-position:-200% 0}}
+.p2-howto{margin-top:18px;padding:16px 18px;border-radius:16px;background:var(--cream);font-size:14px}
+.p2-howto ol{margin:6px 0 0;padding-left:18px;color:var(--muted)}
+.p2-warn{margin-top:14px;padding:14px 16px;border-radius:14px;background:#fff6e5;color:#6b4a12;border:1px solid #f0d5a2;font-size:13.5px}
+html[data-theme="dark"] .p2-warn{background:#3a2f1f;color:#f0cf98;border-color:#5b4627}
+.p2-warn code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px}
+.p2-small{font-size:13px;color:var(--muted);margin-top:12px}.p2-small a,.p2-warn a{color:var(--gold)}
+.p2-card-visual{position:relative;height:190px;max-width:340px;margin:0 auto 22px;border-radius:20px;padding:22px;color:#fff;background:linear-gradient(135deg,#2b241d,#5f4529 60%,#a8804f);box-shadow:0 18px 40px rgba(60,40,20,.35);transition:transform .5s;font-family:"SF Mono",Consolas,monospace}
+.p2-card-visual[data-brand="visa"]{background:linear-gradient(135deg,#1a2a6c,#2a4a9c 60%,#5f7fd8)}
+.p2-card-visual[data-brand="mastercard"]{background:linear-gradient(135deg,#2d1b1b,#7a2e1e 60%,#e4752a)}
+.p2-card-visual.flip{transform:rotateY(12deg) scale(.98)}
+.p2-card-visual .chip{width:42px;height:32px;border-radius:7px;background:linear-gradient(135deg,#e8d4a0,#b99a52)}
+.p2-card-visual .brand{position:absolute;top:22px;right:22px;font:700 15px system-ui;letter-spacing:1px}
+.p2-card-visual .num{font-size:21px;letter-spacing:2px;margin:30px 0 16px}
+.p2-card-visual .row{display:flex;justify-content:space-between;font-size:13px;opacity:.9}
+#cardForm label{display:block;font-size:12.5px;color:var(--muted);margin:12px 0 5px}
+#cardForm input:not([type=hidden]){width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;font-size:16px;font-family:inherit;background:var(--card);color:var(--ink)}
+#cardForm input:focus{outline:2px solid var(--gold2);border-color:transparent}
+.p2-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.p2-pay{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:18px;padding:15px 20px;border:0;border-radius:14px;background:linear-gradient(135deg,#3a2c1e,#8c6a43);color:#fff!important;font-weight:650;font-size:16px;font-family:inherit;text-decoration:none;cursor:pointer;box-shadow:0 10px 26px rgba(120,86,46,.3);transition:transform .15s}
+.p2-pay:hover{transform:translateY(-1px)}.p2-pay:disabled{opacity:.75;cursor:wait}
+.p2-pay.loading::before,.tp-btn.loading span::before{content:"";width:16px;height:16px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;display:inline-block;margin-right:8px;vertical-align:-3px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.p2-ghost{padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:600;font-size:15px;font-family:inherit;cursor:pointer}
+.p2-error{padding:12px 14px;border-radius:12px;background:#fdecea;color:#8a2b1c;font-size:14px;margin:12px 0 0}
+html[data-theme="dark"] .p2-error{background:#3d211c;color:#f2b3a6}
+.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.p2-testcards{margin-top:16px;font-size:13.5px;color:var(--muted)}.p2-testcards summary{cursor:pointer;color:var(--ink)}
+.p2-testcards code{background:var(--cream);padding:2px 6px;border-radius:6px;color:var(--ink)}
+.p2-expired{text-align:center;padding:30px 10px}.p2-expired b{font:400 26px Georgia,serif;display:block}
+.p2-overlay{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:rgba(22,19,15,.55);backdrop-filter:blur(6px)}
+.p2-overlay[hidden]{display:none}
+#confetti{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:60;display:none}
+.p2-paid-card{background:var(--card);border-radius:28px;padding:36px 46px;text-align:center;box-shadow:var(--sh);animation:pop .35s ease}
+.p2-paid-card h2{font:400 34px Georgia,serif;margin:12px 0 4px}
+.p2-check svg{width:84px;height:84px}
+.p2-check.big svg{width:104px;height:104px}
+.p2-check circle{fill:none;stroke:var(--green);stroke-width:3;stroke-dasharray:151;stroke-dashoffset:151;animation:draw .6s ease forwards}
+.p2-check path{fill:none;stroke:var(--green);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .4s .5s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+/* ---------- чек ---------- */
+.s2-wrap{max-width:900px;margin:0 auto 60px;padding:0 24px}
+.s2-hero{text-align:center;margin:10px 0 26px}.s2-hero p{color:var(--muted);font-size:17px}
+.s2-ticket{display:grid;grid-template-columns:1fr 230px;background:var(--card);border-radius:28px;box-shadow:var(--sh);border:1px solid var(--line);position:relative}
+.s2-left{padding:28px 30px}
+.s2-right{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:24px;border-left:2px dashed var(--line);text-align:center;background:#fff;border-radius:0 28px 28px 0;color:#221d17}
+.s2-right span{font-size:12.5px;color:#776d61}
+.s2-ticket::before,.s2-ticket::after{content:"";position:absolute;right:218px;width:24px;height:24px;border-radius:50%;background:var(--cream)}
+.s2-ticket::before{top:-12px}.s2-ticket::after{bottom:-12px}
+.s2-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 18px;margin:14px 0}
+.s2-grid b{font-size:15.5px}
+.s2-parts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+.s2-parts em{font-style:normal;padding:4px 10px;border-radius:999px;background:rgba(47,107,79,.12);color:var(--green)}
+.s2-items{margin-top:16px;border-top:1px dashed var(--line);padding-top:12px}
+.s2-items div{display:flex;justify-content:space-between;padding:4px 0;font-size:14px}
+.s2-sum{border-top:1px solid var(--line);margin-top:6px;padding-top:8px!important}
+.s2-actions{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px;margin-top:22px}
+.s2-actions .p2-pay{margin:0}
+/* ---------- TABLE Pay (телефон) ---------- */
+body.tpay{margin:0;min-height:100vh;background:radial-gradient(600px 400px at 100% 0,rgba(211,168,111,.35),transparent 60%),#16130f;color:#f6efe5;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.tp-shell{max-width:440px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 18px 30px}
+.tp-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.tp-brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.3px}
+.tp-brand i,.tp-merchant i{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#d3a86f,#8c6a43);font:700 16px Georgia,serif;font-style:normal;color:#fff}
+.tp-demo{font-size:11px;font-weight:800;letter-spacing:1.5px;padding:4px 9px;border-radius:99px;background:rgba(255,255,255,.1);color:#f0cf98}
+.tp-screen{display:none;animation:pop .3s ease}.tp-screen.show{display:block}
+.tp-merchant{display:flex;gap:12px;align-items:center;padding:14px;border-radius:18px;background:rgba(255,255,255,.06)}
+.tp-merchant i{width:44px;height:44px;font-size:20px;border-radius:14px}
+.tp-merchant b{display:block}.tp-merchant span{font-size:13.5px;color:#bfb4a6}
+.tp-amount{text-align:center;margin:26px 0 18px}
+.tp-amount small{color:#bfb4a6;font-size:14px}
+.tp-amount strong{display:block;font:300 52px/1.1 Georgia,serif;letter-spacing:-1px}
+.tp-details{margin:0;border-radius:18px;background:rgba(255,255,255,.05);padding:6px 16px}
+.tp-details div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.tp-details div:last-child{border:0}.tp-details dt{color:#bfb4a6}.tp-details dd{margin:0;font-weight:600}
+.tp-methods{display:grid;gap:8px;margin:16px 0}
+.tp-methods label{display:flex;gap:12px;align-items:center;padding:14px;border-radius:16px;background:rgba(255,255,255,.05);border:1.5px solid transparent;cursor:pointer}
+.tp-methods label:has(input:checked){border-color:#d3a86f;background:rgba(211,168,111,.1)}
+.tp-methods input{accent-color:#d3a86f;width:18px;height:18px}
+.tp-methods b{display:block;font-size:15px}.tp-methods small{color:#bfb4a6}
+.tp-timer{text-align:center;font-size:13.5px;color:#bfb4a6}
+.tp-btn{width:100%;padding:18px;border:0;border-radius:18px;background:linear-gradient(135deg,#d3a86f,#a8804f);color:#16130f;font-weight:700;font-size:18px;font-family:inherit;cursor:pointer;box-shadow:0 14px 30px rgba(211,168,111,.25)}
+.tp-btn:active{transform:scale(.98)}.tp-btn:disabled{opacity:.8}
+.tp-btn.loading span::before{border-color:rgba(0,0,0,.25);border-top-color:#16130f}
+.tp-link{display:block;width:100%;margin-top:10px;padding:12px;border:0;background:transparent;color:#bfb4a6;font:inherit;cursor:pointer}
+.tp-note{text-align:center;font-size:12.5px;color:#958a7d}
+.tp-done,.tp-fail{text-align:center;padding-top:40px}
+.tp-done h1,.tp-fail h1{font:400 34px Georgia,serif;margin:16px 0 4px}
+.tp-sum{font:300 40px Georgia,serif;margin:0 0 8px;color:#9fe0b8}
+.tp-done .p2-check circle,.tp-done .p2-check path{stroke:#6fd29a}
+.tp-x{width:96px;height:96px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font:700 46px system-ui;background:rgba(181,69,47,.2);color:#f2a08c}
+.tp-status{display:inline-block;margin:18px 0 12px;padding:8px 16px;border-radius:99px;font-weight:700;background:rgba(255,255,255,.08)}
+.tp-status.st-confirmed{background:rgba(111,210,154,.18);color:#9fe0b8}.tp-status.st-arrived{background:rgba(63,111,181,.3);color:#bcd2f3}
+.tp-status.st-cancelled{background:rgba(181,69,47,.25);color:#f2a08c}
+.tp-ok{padding:12px;border-radius:12px;background:rgba(111,210,154,.15);color:#9fe0b8;text-align:center}
+@media(max-width:900px){.p2-layout{grid-template-columns:1fr}.p2-summary{position:static}.s2-ticket{grid-template-columns:1fr}.s2-right{border-left:0;border-top:2px dashed var(--line);border-radius:0 0 28px 28px}.s2-ticket::before,.s2-ticket::after{display:none}.s2-grid{grid-template-columns:repeat(2,1fr)}.s2-actions{grid-template-columns:1fr}.p2-secure{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.p2-header,.s2-actions,#confetti{display:none}body.pay2{background:#fff}.s2-ticket{box-shadow:none}}

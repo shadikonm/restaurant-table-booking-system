@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TABLE — Бронь №{{ reservation['id'] }} подтверждена</title>
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/preferences.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/pay2026.css') }}">
+<script src="{{ url_for('static', filename='js/security.js') }}"></script>
+</head>
+<body class="pay2 success" data-rid="{{ reservation['id'] }}">
+<header class="p2-header">
+  <a href="{{ url_for('home') }}" class="p2-logo">TABLE</a>
+  <span class="p2-secure"><i></i>Бронь подтверждена</span>
+  <a href="{{ url_for('account') }}" class="p2-back">Личный кабинет</a>
+</header>
+<canvas id="confetti"></canvas>
+<main class="s2-wrap">
+  <div class="s2-hero">
+    <div class="p2-check big"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-17"/></svg></div>
+    <h1>До встречи, {{ reservation['customer_name'].split()[0] }}!</h1>
+    <p>Стол №{{ reservation['table_number'] }} ждёт вас {{ reservation['reservation_date'] }} в {{ reservation['reservation_time'] }}.</p>
+  </div>
+
+  <article class="s2-ticket">
+    <div class="s2-left">
+      <p class="p2-eyebrow">Электронный чек · TABLE-{{ reservation['id'] }}</p>
+      <div class="s2-grid">
+        <div><span>Бронь</span><b>№{{ reservation['id'] }}</b></div>
+        <div><span>Стол</span><b>№{{ reservation['table_number'] }}</b></div>
+        <div><span>Дата</span><b>{{ reservation['reservation_date'] }}</b></div>
+        <div><span>Время</span><b>{{ reservation['reservation_time'] }}</b></div>
+        <div><span>Гостей</span><b>{{ reservation['guests'] }}</b></div>
+        <div><span>Оплата</span><b>{{ {'card':'Тестовая карта','qr_phone':'QR с телефона','qr_wallet':'Кошелёк телефона','qr_split':'QR, разделено между гостями','kaspi':'Демо QR','apple_pay':'Демо-кошелёк'}.get(reservation['payment_method'], 'Демо') }}</b></div>
+        <div><span>Оплачено</span><b>{{ reservation['paid_at'] }}</b></div>
+        <div><span>Депозит</span><b>{{ '{:,}'.format(amount).replace(',', ' ') }} ₸</b></div>
+      </div>
+      {% if parts and parts|length > 1 %}
+      <div class="s2-parts"><span>Разделено между гостями:</span>
+        {% for p in parts %}<em>{{ p['part_no'] }}. {{ '{:,}'.format(p['amount']).replace(',', ' ') }} ₸ ✓</em>{% endfor %}
+      </div>
+      {% endif %}
+      {% if preorder_items %}
+      <div class="s2-items"><p class="p2-eyebrow">Предзаказ</p>
+        {% for item in preorder_items %}<div><span>{{ item['name'] }} × {{ item['quantity'] }}</span><b>{{ '{:,}'.format(item['total']).replace(',', ' ') }} ₸</b></div>{% endfor %}
+        <div class="s2-sum"><span>Останется оплатить на месте</span><b>{{ '{:,}'.format([preorder_total - amount, 0]|max).replace(',', ' ') }} ₸</b></div>
+      </div>
+      {% endif %}
+      <p class="p2-demo">Чек демонстрационный: деньги не списывались, фискальным документом не является.</p>
+    </div>
+    <div class="s2-right">
+      {{ checkin_qr }}
+      <b>Покажите на входе</b>
+      <span>Администратор отсканирует код и отметит ваш приход</span>
+    </div>
+  </article>
+
+  <div class="s2-actions">
+    <a class="p2-pay" href="{{ url_for('table_pay.calendar', rid=reservation['id']) }}">📅 Добавить в календарь</a>
+    <button type="button" class="p2-ghost" id="shareBtn">↗ Поделиться с друзьями</button>
+    <button type="button" class="p2-ghost" id="printBtn">🖨 Сохранить PDF</button>
+  </div>
+</main>
+<script src="{{ url_for('static', filename='js/confetti.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/success.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/preferences.js') }}" defer></script>
+</body>
+</html>

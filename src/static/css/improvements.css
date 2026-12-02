@@ -1,0 +1,432 @@
+/* Accessible, responsive enhancements; existing button behavior unchanged. */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+:focus-visible { outline: 3px solid #2475bf !important; outline-offset: 3px; }
+[hidden] { display: none !important; }
+.account-extra { max-width: 1080px; margin: 20px auto 28px; padding: 0 16px; }
+.account-profile-edit { border: 1px solid #b6b6b6; border-radius: 12px; padding: 15px 20px; margin-bottom: 14px; }
+.account-profile-edit summary { cursor: pointer; font-weight: 700; }
+.account-profile-form { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin-top: 16px; }
+.account-profile-form label { display: grid; gap: 6px; min-width: 180px; flex: 1; }
+.account-profile-form input { padding: 11px; border: 1px solid #999; border-radius: 8px; background: var(--card-bg, #fff); color: var(--text-color, #222); }
+.account-profile-form button, .history-filter { border: 1px solid #888; border-radius: 8px; padding: 10px 15px; cursor: pointer; background: var(--card-bg, #fff); color: var(--text-color, #222); }
+.history-filter.is-active { outline: 2px solid #8a6c45; font-weight: 700; }
+.account-history-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.account-history-note { line-height: 1.5; }
+@media (max-width: 640px) { .account-profile-form { flex-direction: column; align-items: stretch; } .account-profile-form label { width: 100%; } .account-extra { padding: 0 12px; } button, a, select, input { max-width: 100%; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+
+/* Shared premium restaurant interface */
+:root {
+    --brand-ink: #29251f;
+    --brand-muted: #746d63;
+    --brand-accent: #98764e;
+    --brand-accent-dark: #765a38;
+    --brand-border: #e8e1d7;
+    --brand-surface: #fffdfa;
+    --brand-canvas: #f5f2ec;
+    --brand-shadow: 0 18px 48px rgba(48, 39, 27, 0.08);
+}
+
+body {
+    background-color: var(--brand-canvas);
+    color: var(--brand-ink);
+}
+
+body:not(.login-page)::before {
+    position: fixed;
+    z-index: -1;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 92% 3%, rgba(196, 169, 127, 0.11), transparent 34%),
+        radial-gradient(ellipse at 0% 70%, rgba(206, 194, 173, 0.10), transparent 32%);
+    content: "";
+    pointer-events: none;
+}
+
+header,
+.auth-header,
+.account-header,
+.admin-header,
+.pay-header {
+    background: rgba(255, 253, 250, 0.96);
+    border-color: var(--brand-border);
+    box-shadow: 0 5px 22px rgba(48, 39, 27, 0.04);
+    color: var(--brand-ink);
+    backdrop-filter: blur(14px);
+}
+
+.logo,
+.auth-header .logo,
+.account-header .logo,
+.admin-header .logo,
+.pay-header .logo {
+    color: var(--brand-ink);
+}
+
+nav a,
+.my-booking-nav,
+.header-actions a,
+.admin-header .header-actions a,
+.pay-header .back {
+    color: var(--brand-muted);
+}
+
+nav a,
+.my-booking-nav,
+.header-actions a,
+.admin-header .header-actions a,
+.pay-header .back,
+.nav-tab {
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+nav a:hover,
+.my-booking-nav:hover,
+.header-actions a:hover,
+.admin-header .header-actions a:hover,
+.pay-header .back:hover {
+    color: var(--brand-accent-dark);
+}
+
+.hero {
+    min-height: 540px;
+    background:
+        radial-gradient(ellipse at 78% 25%, rgba(176, 142, 91, 0.25), transparent 35%),
+        linear-gradient(115deg, rgba(28, 27, 24, 0.98), rgba(54, 46, 36, 0.91) 58%, rgba(87, 67, 45, 0.88));
+}
+
+.hero h1 {
+    max-width: 760px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+}
+
+.hero-btn,
+.booking button,
+.auth-submit,
+.login-button,
+.pay-card button,
+.success-button,
+.new-booking-button,
+.pay-button,
+.primary-button,
+.full-button,
+.enable-table-button,
+.table-toggle-button,
+.account-profile-form button {
+    border-radius: 10px;
+    background: var(--brand-accent);
+    color: #fff;
+    font-weight: 650;
+    box-shadow: 0 7px 16px rgba(118, 90, 56, 0.16);
+    transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.hero-btn:hover,
+.booking button:hover,
+.auth-submit:hover,
+.login-button:hover,
+.pay-card button:hover,
+.success-button:hover,
+.new-booking-button:hover,
+.pay-button:hover,
+.primary-button:hover,
+.full-button:hover,
+.enable-table-button:hover,
+.table-toggle-button:hover,
+.account-profile-form button:hover {
+    background: var(--brand-accent-dark);
+    box-shadow: 0 10px 22px rgba(118, 90, 56, 0.23);
+    transform: translateY(-1px);
+}
+
+.booking,
+.auth-card,
+.login-card,
+.pay-card,
+.profile-card,
+.reservation-card,
+.dashboard-kpi,
+.dashboard-panel,
+.report-kpi,
+.report-panel,
+.highlight-card,
+.today-card,
+.admin-table-card,
+.preorder-admin-card,
+.modal-card,
+.card,
+.booking-card,
+.account-profile-edit {
+    border: 1px solid var(--brand-border);
+    border-radius: 16px;
+    background: var(--brand-surface);
+    box-shadow: var(--brand-shadow);
+}
+
+.booking {
+    padding: clamp(20px, 3vw, 32px);
+    border-radius: 18px;
+}
+
+.booking input,
+.booking select,
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    border-color: #ded7cc;
+    border-radius: 9px;
+    background-color: #fffefa;
+    color: var(--brand-ink);
+    transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):focus,
+select:focus,
+textarea:focus {
+    border-color: var(--brand-accent);
+    box-shadow: 0 0 0 4px rgba(152, 118, 78, 0.13);
+    outline: none;
+}
+
+.auth-page {
+    display: grid;
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    align-items: center;
+    gap: clamp(36px, 7vw, 96px);
+}
+
+.auth-intro {
+    margin-bottom: 0;
+}
+
+.auth-card {
+    max-width: none;
+}
+
+.auth-intro h1,
+.account-title h1,
+.page-title h1,
+.login-card h1,
+.pay-card h1 {
+    color: var(--brand-ink);
+    letter-spacing: -0.035em;
+}
+
+.eyebrow {
+    color: var(--brand-accent-dark);
+}
+
+.auth-description,
+.account-description,
+.page-description,
+.login-description,
+.demo-note,
+.hall-description {
+    color: var(--brand-muted);
+}
+
+.auth-card,
+.login-card,
+.pay-card {
+    padding: clamp(28px, 5vw, 48px);
+}
+
+.form-group label,
+.booking label {
+    color: #655b4e;
+}
+
+.header-actions a,
+.pay-header .back {
+    border-color: var(--brand-border);
+    border-radius: 9px;
+}
+
+.admin-header {
+    gap: 20px;
+}
+
+.admin-nav {
+    gap: 5px;
+}
+
+.nav-tab {
+    border-radius: 9px;
+    color: var(--brand-muted);
+}
+
+.nav-tab:hover,
+.nav-tab.active {
+    background: #f2ece2;
+    color: var(--brand-accent-dark);
+}
+
+.dashboard-kpi,
+.report-kpi,
+.highlight-card {
+    padding: 23px;
+}
+
+.dashboard-kpi > strong,
+.report-kpi strong,
+.highlight-card strong {
+    color: var(--brand-ink);
+}
+
+.section-heading,
+.panel-heading {
+    color: var(--brand-ink);
+}
+
+.zone-tab,
+.secondary-button,
+.reset-button,
+.view-button,
+.history-filter,
+.account-profile-form button {
+    border-radius: 9px;
+}
+
+.zone-tab.active,
+.history-filter.is-active {
+    background: #f2ece2;
+    color: var(--brand-accent-dark);
+}
+
+.reservation-card,
+.admin-table-card,
+.preorder-admin-card,
+.dashboard-panel,
+.report-panel {
+    transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.reservation-card:hover,
+.admin-table-card:hover,
+.preorder-admin-card:hover {
+    border-color: #d3c2a8;
+    box-shadow: 0 20px 44px rgba(48, 39, 27, 0.12);
+    transform: translateY(-2px);
+}
+
+.status,
+.table-state,
+.preorder-status {
+    border-radius: 999px;
+}
+
+.summary div,
+.detail-item,
+.details-grid > div {
+    border-radius: 10px;
+}
+
+.method {
+    border-radius: 11px;
+    transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+.method:hover {
+    border-color: #cbb99d;
+    transform: translateY(-1px);
+}
+
+.method:has(input:checked) {
+    border-color: var(--brand-accent);
+    background: #f8f4ed;
+}
+
+html[data-theme="dark"] .logo,
+html[data-theme="dark"] nav a,
+html[data-theme="dark"] .my-booking-nav,
+html[data-theme="dark"] .header-actions a,
+html[data-theme="dark"] .admin-name,
+html[data-theme="dark"] .pay-header .back {
+    color: #e8e5e0;
+}
+
+html[data-theme="dark"] .nav-tab.active,
+html[data-theme="dark"] .nav-tab:hover,
+html[data-theme="dark"] .zone-tab.active {
+    background: #3b342b;
+    color: #f1dfc4;
+}
+
+.table-preferences {
+    border-color: rgba(152, 118, 78, 0.22);
+    box-shadow: 0 12px 32px rgba(48, 39, 27, 0.14);
+    backdrop-filter: blur(14px);
+}
+
+@media (max-width: 760px) {
+    .auth-page {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: start;
+    }
+
+    .auth-intro {
+        max-width: 100%;
+    }
+
+    .hero {
+        min-height: 460px;
+        padding: 72px 7%;
+    }
+
+    .admin-header {
+        padding-block: 14px;
+    }
+
+    .admin-nav {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+
+    .auth-card,
+    .login-card,
+    .pay-card {
+        padding: 28px 22px;
+    }
+
+    .booking {
+        border-radius: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    nav a,
+    .my-booking-nav,
+    .header-actions a,
+    .admin-header .header-actions a,
+    .pay-header .back,
+    .nav-tab,
+    .hero-btn,
+    .booking button,
+    .auth-submit,
+    .login-button,
+    .pay-card button,
+    .success-button,
+    .new-booking-button,
+    .pay-button,
+    .primary-button,
+    .full-button,
+    .enable-table-button,
+    .table-toggle-button,
+    .reservation-card,
+    .admin-table-card,
+    .preorder-admin-card,
+    .method,
+    input,
+    select,
+    textarea {
+        transition: none;
+    }
+}

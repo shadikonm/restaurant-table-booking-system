@@ -11,9 +11,7 @@ jobs:
     timeout-minutes: 15
     env:
       SECRET_KEY: ci-only-session-secret
-      ADMIN_USERNAME: ci_admin
-      ADMIN_PASSWORD: ci-only-password
-      FLASK_DEBUG: '0'
+      ADMIN_PASSWORD: ci-only-admin-password
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,17 +21,17 @@ jobs:
         with:
           node-version: '22'
       - name: Install dependencies
-        run: python -m pip install -r requirements.txt -r requirements-dev.txt
+        run: python -m pip install -r requirements-dev.txt pip-audit
       - name: Lint
-        run: python -m ruff check app.py assistant_service.py db_integrity.py maintenance.py monitor.py tests scripts --select E4,E7,E9,F
+        run: ruff check src tests evals scripts/audit_locales.py
       - name: Tests
-        run: python -m pytest tests -v --junitxml=reports/tests.xml
+        run: pytest --cov --cov-report=xml --cov-fail-under=55 --junitxml=reports/junit.xml
       - name: JavaScript syntax
-        run: find static/js -name '*.js' -print0 | xargs -0 -n1 node --check
-      - name: Dependency audit
-        run: python -m pip_audit -r requirements.txt --format json -o reports/dependency-audit.json
+        run: find src/static/js -name '*.js' -print0 | xargs -0 -n1 node --check
       - name: Locale audit
         run: python scripts/audit_locales.py --strict
+      - name: Dependency audit
+        run: python -m pip_audit -r requirements.txt --format json -o reports/dependency-audit.json
       - name: Build clean source artifact
         run: |
           mkdir -p dist
@@ -43,5 +41,6 @@ jobs:
         with:
           name: TABLE-checks-and-source
           path: |
+            coverage.xml
             reports/
             dist/

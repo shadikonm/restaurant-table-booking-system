@@ -1,42 +1,39 @@
-# TABLE
+# TABLE — система онлайн-бронирования столиков
 
-Веб-система бронирования одного ресторана: Python 3.12+, Flask, Jinja2, SQLite, HTML/CSS/JavaScript. 10 столов в зале, 6 на террасе.
+Учебный проект курса «Управление ИТ-проектами» (4 курс, осень 2026).
+Команда: **Акимгереева Шадияра** (руководитель проекта, backend) · **Ахметова Зарина** (аналитика, интерфейс, локализация) · **Алпысбаева Жанерке** (тестирование, CI/CD, ИИ-помощник).
 
-## Запуск на Mac
+Гость выбирает дату, время и стол на схеме (10 столов в зале, 6 на террасе), делает предзаказ, вносит демо-депозит и управляет бронью в кабинете или в «Моя бронь». Помощник в чате понимает фразы вроде «столик завтра в 7 вечера на четверых на террасе», проверяет свободные столы и оформляет бронь. Администратор видит брони на сегодня, меняет статусы, переносит брони, управляет столами, смотрит журнал и выгружает отчёты в Excel/PDF. Интерфейс на русском, казахском и английском, светлая и тёмная тема.
 
+- [Лабораторные 1–15](labs/README.md) · [Материалы защиты](labs/DEFENSE.md) · [Доска проекта](https://github.com/users/shadikonm/projects/2/views/2)
+
+## Запуск
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-export SECRET_KEY="$(python -c 'import secrets; print(secrets.token_hex(32))')"
-export ADMIN_USERNAME=admin
-export ADMIN_PASSWORD="$(python -c 'import getpass; print(getpass.getpass("Пароль администратора: "))')"
-python app.py
+python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements-dev.txt
+export SECRET_KEY="$(python -c 'import secrets;print(secrets.token_hex(32))')" ADMIN_PASSWORD="длинный-пароль-администратора"
+python src/app.py                                         # http://127.0.0.1:5001, админка /admin/login
 ```
+**Оплата с телефона по QR:** запустите `HOST=0.0.0.0 python src/app.py` с установленными `SECRET_KEY` и `ADMIN_PASSWORD`. В терминале появится строка «С телефона (та же Wi-Fi): http://192.168.x.x:5001». Телефон должен быть в той же Wi-Fi сети, что и компьютер; при первом запуске Windows спросит про брандмауэр — разрешите доступ для частных сетей. Оплатите бронь на 5+ гостей → на странице оплаты отсканируйте QR камерой телефона → «Оплатить» → на телефоне «Оплачено», на компьютере откроется чек. Если сети разные (например, университетский Wi-Fi блокирует устройства друг от друга) — раздайте интернет с телефона на ноутбук или используйте туннель и `PUBLIC_BASE_URL`.
 
-Откройте http://127.0.0.1:5000. Пустая база создаётся автоматически. Общего встроенного пароля администратора нет. Debug выключен.
-
-## Функции
-
-Регистрация, вход, схема столов, доступность, бронирование, предзаказ, кабинет, отмена, админ-панель, журнал, помощник и демонстрационная предоплата.
-
-Предоплата 5000 ₸: >4 гостей; любой предзаказ; 4 гостя за столом на 6; 1–2 гостя за столом вместимостью >2. До оплаты pending_payment, резерв 15 минут. Продолжение оплаты в кабинете. Реального списания денег нет. Параллельные пересечения запрещены триггерами SQLite; администратор не может подтвердить неоплаченную обязательную предоплату.
+Docker: `cp .env.example .env` (заполнить) → `docker compose up -d --build` → http://localhost:8000. Мониторинг: `docker compose --profile monitoring up -d` → Uptime Kuma на :3001.
+Помощник с языковой моделью (необязательно): `OLLAMA_MODEL=qwen2.5:3b` (локально) или `OPENAI_API_KEY`. Без них работает режим правил.
 
 ## Проверки
-
 ```bash
-python -m pip install -r requirements-dev.txt
-python -m pytest tests -v
-python -m ruff check app.py assistant_service.py db_integrity.py maintenance.py monitor.py tests scripts --select E4,E7,E9,F
-python -m pip_audit -r requirements.txt
+ruff check src tests evals scripts/audit_locales.py                                   # линтер
+pytest --cov --cov-fail-under=55               # временная БД
+python scripts/audit_locales.py --strict       # переводы RU/KK/EN
+python scripts/quick_load.py --users 30        # нагрузка (или k6 run tests/load/browse.js)
+python evals/run_eval.py --approach rules      # замер помощника
 ```
 
-[Лабораторные 1–15](labs/README.md) · [ADR](docs/adr/README.md) · [Демонстрация](docs/DEMO_SCRIPT.md).
+## Структура
+`src/` — приложение (Flask, SQLite, шаблоны, статика, помощник) · `tests/` — автотесты и нагрузочные сценарии · `scripts/` — DORA, метрики потока, статус-отчёт, дашборд, генератор тестовых данных · `notebooks/` — Монте-Карло · `evals/` — набор и замеры ИИ · `labs/` и `docs/` — артефакты лабораторных · `.github/` — CI, шаблоны задач.
 
-## Эксплуатация и ограничения
+## Ограничения
+Оплата демонстрационная (деньги не списываются). Данные в `docs/` с пометкой ⚠ требуют реальных событий (интервью, UAT, выгрузка доски, прогоны CI) и заполняются командой по факту.
 
-`python maintenance.py backup` создаёт SQLite backup. Восстановление после остановки сайта: `python maintenance.py restore ПУТЬ`. SMTP требует настройки; без неё доставка писем не заявляется.
+По умолчанию SQLite хранится в `src/restaurant.db`. Чтобы открыть прежнюю локальную базу, сначала сделайте её копию и задайте `DATABASE_PATH` абсолютным путём к копии.
 
-`docker compose up -d` запускает Uptime Kuma на порту 3001. Добавьте monitor `http://host.docker.internal:5000/health`. Конфигурация не доказывает уже проведённый мониторинг.
-
-Не публикуйте .env, клиентскую базу, копии и логи. Классификатор Ollama ЛЗ 12 — отдельный эксперимент; FAQ сайта не приравнивается к нему. Production-запуск не заявлен. До него необходимы утверждение политики данных, HTTPS и эксплуатационный сервер. Остаток действий: [реестр](labs/REMAINING_ACTIONS.md).
+Исторические отчёты в `labs/` относятся к своим версиям и прогонам.
