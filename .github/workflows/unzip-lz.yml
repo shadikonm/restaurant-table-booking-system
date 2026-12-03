@@ -1,0 +1,19 @@
+name: Unzip LZ archive
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip archive
+        run: unzip -o TABLE_LZ_01-15_Komanda.zip -d .
+      - name: Commit extracted folders
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add TABLE_15_LZ
+          git commit -m "docs: ЛЗ 1–15 архивтен ашылды (TABLE_15_LZ)"
+          git push
