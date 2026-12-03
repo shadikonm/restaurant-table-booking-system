@@ -1,0 +1,103 @@
+test_account_cancellation (test_app.RestaurantTests.test_account_cancellation) ... ok
+test_admin_authorization_and_tables (test_app.RestaurantTests.test_admin_authorization_and_tables) ... [2026-12-03 02:52:35,969] WARNING in app: HTTP method=GET path=/api/admin/tables status=401 duration_ms=0.0
+ok
+test_admin_report_exports (test_app.RestaurantTests.test_admin_report_exports) ... [2026-12-03 02:52:36,003] WARNING in app: HTTP method=GET path=/admin/reports/export/csv status=404 duration_ms=0.1
+[2026-12-03 02:52:36,004] WARNING in app: HTTP method=GET path=/admin/reports/export/pdf status=400 duration_ms=0.0
+ok
+test_assistant_and_menu (test_app.RestaurantTests.test_assistant_and_menu) ... ok
+test_assistant_books_available_table (test_app.RestaurantTests.test_assistant_books_available_table) ... ok
+test_create_and_conflict (test_app.RestaurantTests.test_create_and_conflict) ... [2026-12-03 02:52:36,024] WARNING in app: HTTP method=POST path=/api/reservations status=409 duration_ms=0.6
+ok
+test_csrf_rejected (test_app.RestaurantTests.test_csrf_rejected) ... [2026-12-03 02:52:36,026] WARNING in app: HTTP method=POST path=/api/reservations status=403 duration_ms=0.1
+ok
+test_deposit_only_for_large_party_or_preorder (test_app.RestaurantTests.test_deposit_only_for_large_party_or_preorder) ... src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=2, proto=0, laddr=('0.0.0.0', 35661)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_deposit_required_for_preorder (test_app.RestaurantTests.test_deposit_required_for_preorder) ... ok
+test_four_guests_at_six_seats_requires_payment (test_app.RestaurantTests.test_four_guests_at_six_seats_requires_payment) ... ok
+test_home_and_health (test_app.RestaurantTests.test_home_and_health) ... ok
+test_pending_booking_blocks_double_booking (test_app.RestaurantTests.test_pending_booking_blocks_double_booking) ... [2026-12-03 02:52:36,190] WARNING in app: HTTP method=POST path=/api/reservations status=409 duration_ms=0.6
+ok
+test_registration_and_login (test_app.RestaurantTests.test_registration_and_login) ... ok
+test_small_party_at_large_table_requires_payment (test_app.RestaurantTests.test_small_party_at_large_table_requires_payment) ... src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=2, proto=0, laddr=('0.0.0.0', 45192)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_two_guests_at_two_seats_no_payment (test_app.RestaurantTests.test_two_guests_at_two_seats_no_payment) ... ok
+test_chat_creates_real_booking (test_assistant.AssistantApiTests.test_chat_creates_real_booking) ... ok
+test_chat_requires_csrf_and_limits_length (test_assistant.AssistantApiTests.test_chat_requires_csrf_and_limits_length) ... [2026-12-03 02:52:36,312] WARNING in app: HTTP method=POST path=/api/assistant/chat status=403 duration_ms=0.1
+[2026-12-03 02:52:36,312] WARNING in app: HTTP method=POST path=/api/assistant/chat status=400 duration_ms=0.1
+ok
+test_reservation_outside_hours_rejected (test_assistant.AssistantApiTests.test_reservation_outside_hours_rejected) ... [2026-12-03 02:52:36,314] WARNING in app: HTTP method=POST path=/api/reservations status=400 duration_ms=0.2
+ok
+test_deposit_link_for_large_party (test_assistant.DialogTests.test_deposit_link_for_large_party) ... ok
+test_english_reply (test_assistant.DialogTests.test_english_reply) ... ok
+test_full_booking_with_alternative_time (test_assistant.DialogTests.test_full_booking_with_alternative_time) ... ok
+test_logged_in_user_skips_name_and_phone (test_assistant.DialogTests.test_logged_in_user_skips_name_and_phone) ... ok
+test_question_inside_flow_keeps_booking (test_assistant.DialogTests.test_question_inside_flow_keeps_booking) ... ok
+test_stop_and_invalid_guests (test_assistant.DialogTests.test_stop_and_invalid_guests) ... ok
+test_date_with_month_name_and_dotted (test_assistant.ParsingTests.test_date_with_month_name_and_dotted) ... ok
+test_intents (test_assistant.ParsingTests.test_intents) ... ok
+test_kazakh_and_english (test_assistant.ParsingTests.test_kazakh_and_english) ... ok
+test_phone_normalized (test_assistant.ParsingTests.test_phone_normalized) ... ok
+test_relative_dates_and_evening_time (test_assistant.ParsingTests.test_relative_dates_and_evening_time) ... ok
+test_time_requires_context (test_assistant.ParsingTests.test_time_requires_context) ... ok
+test_weekday_and_people (test_assistant.ParsingTests.test_weekday_and_people) ... ok
+test_production_refuses_demo_password (test_assistant.ProductionConfigTests.test_production_refuses_demo_password) ... ok
+test_admin_cannot_confirm_unpaid (test_integrity.IntegrityTests.test_admin_cannot_confirm_unpaid) ... [2026-12-03 02:52:36,593] WARNING in app: HTTP method=PATCH path=/api/reservations/1/status status=409 duration_ms=0.7
+ok
+test_concurrent_writers_only_one_booking (test_integrity.IntegrityTests.test_concurrent_writers_only_one_booking) ... ok
+test_pending_cancellation (test_integrity.IntegrityTests.test_pending_cancellation) ... ok
+test_day_overview (test_payments.TablePayTests.test_day_overview) ... [2026-12-03 02:52:36,741] WARNING in app: HTTP method=GET path=/api/day-overview status=400 duration_ms=0.1
+ok
+test_decline_issues_new_link (test_payments.TablePayTests.test_decline_issues_new_link) ... src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 40249)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 46967)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[2026-12-03 02:52:36,759] WARNING in app: HTTP method=POST path=/pay/m/E9fLQaIYO25m7fzkI989pBZV/confirm status=409 duration_ms=0.4
+ok
+test_expired_booking_cannot_be_paid (test_payments.TablePayTests.test_expired_booking_cannot_be_paid) ... src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 56401)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[2026-12-03 02:52:36,769] WARNING in app: HTTP method=POST path=/pay/m/_j3BCU1pgDObXZom9gtELtkm/confirm status=409 duration_ms=0.4
+ok
+test_qr_scan_then_pay_confirms_booking (test_payments.TablePayTests.test_qr_scan_then_pay_confirms_booking) ... src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 48818)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 58094)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 58224)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_receipt_has_checkin_qr_and_calendar (test_payments.TablePayTests.test_receipt_has_checkin_qr_and_calendar) ... src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 59626)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=2, proto=0, laddr=('0.0.0.0', 50858)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_split_amounts (test_payments.TablePayTests.test_split_amounts) ... ok
+test_split_into_three_parts (test_payments.TablePayTests.test_split_into_three_parts) ... src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 53061)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 33872)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[2026-12-03 02:52:36,818] WARNING in app: HTTP method=POST path=/api/payment/1/split status=409 duration_ms=0.3
+src/payments.py:110: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=2, proto=0, laddr=('0.0.0.0', 42404)>
+  ip = lan_ip()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_split_limited_by_guests_and_access (test_payments.TablePayTests.test_split_limited_by_guests_and_access) ... [2026-12-03 02:52:36,826] WARNING in app: HTTP method=POST path=/api/payment/1/split status=400 duration_ms=0.2
+[2026-12-03 02:52:36,827] WARNING in app: HTTP method=GET path=/api/payment/1/state status=403 duration_ms=0.2
+ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.930s
+
+OK

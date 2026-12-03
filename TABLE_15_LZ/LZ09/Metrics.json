@@ -1,0 +1,16 @@
+[
+  {
+    "sprint": 1,
+    "closed": 13,
+    "median_lead_h": 106.18,
+    "p85_lead_h": 418.88,
+    "mean_lead_h": 250.39
+  },
+  {
+    "sprint": 2,
+    "closed": 26,
+    "median_lead_h": 461.68,
+    "p85_lead_h": 462.63,
+    "mean_lead_h": 361.22
+  }
+]

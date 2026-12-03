@@ -1,0 +1,42 @@
+name: Weekly PM Report
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 5 * * 1'
+permissions:
+  contents: read
+  issues: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OLLAMA_MODEL: qwen2.5:0.5b
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Ollama on the runner
+        run: |
+          curl --fail --show-error --silent --location https://ollama.com/install.sh -o /tmp/install-ollama.sh
+          sh /tmp/install-ollama.sh
+      - name: Generate the status report
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if ! curl -fsS http://127.0.0.1:11434/api/tags; then
+            ollama serve > /tmp/ollama-pm.log 2>&1 &
+          fi
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:11434/api/tags > /dev/null
+          ollama pull "$OLLAMA_MODEL"
+          python scripts/table_weekly_report.py --ollama "$OLLAMA_MODEL" --out reports/project
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-pm-report
+          path: reports/project/
+          if-no-files-found: error

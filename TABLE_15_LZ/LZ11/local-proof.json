@@ -1,0 +1,25 @@
+{
+  "commit": "7f864868adac63503aa44c7fdf19dc903c7a9302",
+  "tracked_src_tests_verified": 46,
+  "environment": "local, isolated temporary SQLite",
+  "scheme": [
+    "admin_logs",
+    "email_reminders",
+    "menu_items",
+    "payment_parts",
+    "reservation_items",
+    "reservations",
+    "table_settings",
+    "users"
+  ],
+  "reservation_count": 1,
+  "guest_export_http": 302,
+  "admin_export_http": 200,
+  "mime": "application/pdf",
+  "pdf_pages": 1,
+  "pdf_bytes": 48847,
+  "restore_time_ms": 0.39,
+  "changed": "cancelled",
+  "restored": "confirmed",
+  "integrity": "ok"
+}

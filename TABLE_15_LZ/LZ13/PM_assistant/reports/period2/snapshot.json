@@ -1,0 +1,219 @@
+{
+  "repository": "shadikonm/restaurant-table-booking-system",
+  "timezone": "Asia/Almaty",
+  "collected_at": "2026-11-26T16:35:29+05:00",
+  "start": "2026-10-04",
+  "end": "2026-10-10",
+  "issues": [
+    {
+      "number": 3,
+      "closed_at": "2026-10-04T14:27:15Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/3"
+    },
+    {
+      "number": 7,
+      "closed_at": "2026-10-04T14:04:23Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/7"
+    },
+    {
+      "number": 9,
+      "closed_at": "2026-10-04T14:04:37Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/9"
+    },
+    {
+      "number": 10,
+      "closed_at": "2026-10-04T14:04:39Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/10"
+    },
+    {
+      "number": 11,
+      "closed_at": "2026-10-04T14:04:42Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/11"
+    },
+    {
+      "number": 12,
+      "closed_at": "2026-10-04T14:27:18Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/12"
+    },
+    {
+      "number": 13,
+      "closed_at": "2026-10-04T14:50:08Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/13"
+    },
+    {
+      "number": 14,
+      "closed_at": "2026-10-04T14:05:01Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/14"
+    },
+    {
+      "number": 15,
+      "closed_at": "2026-10-04T14:50:11Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/15"
+    },
+    {
+      "number": 16,
+      "closed_at": "2026-10-04T14:05:01Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/16"
+    },
+    {
+      "number": 17,
+      "closed_at": "2026-10-04T14:05:06Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/17"
+    },
+    {
+      "number": 18,
+      "closed_at": "2026-10-04T14:50:14Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/18"
+    },
+    {
+      "number": 19,
+      "closed_at": "2026-10-04T14:05:09Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/19"
+    },
+    {
+      "number": 20,
+      "closed_at": "2026-10-04T15:37:21Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/20"
+    },
+    {
+      "number": 21,
+      "closed_at": "2026-10-04T15:49:20Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/21"
+    },
+    {
+      "number": 22,
+      "closed_at": "2026-10-04T15:49:22Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/22"
+    },
+    {
+      "number": 23,
+      "closed_at": "2026-10-04T15:49:24Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/23"
+    },
+    {
+      "number": 25,
+      "closed_at": "2026-10-04T14:05:43Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/25"
+    },
+    {
+      "number": 26,
+      "closed_at": "2026-10-03T21:18:16Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/26"
+    },
+    {
+      "number": 30,
+      "closed_at": "2026-10-03T21:18:24Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/30"
+    },
+    {
+      "number": 32,
+      "closed_at": "2026-10-03T21:18:28Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/32"
+    },
+    {
+      "number": 33,
+      "closed_at": "2026-10-03T20:54:00Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/33"
+    },
+    {
+      "number": 35,
+      "closed_at": "2026-10-03T20:41:26Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/35"
+    },
+    {
+      "number": 42,
+      "closed_at": "2026-10-03T20:53:54Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/42"
+    },
+    {
+      "number": 43,
+      "closed_at": "2026-10-04T14:03:55Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/43"
+    },
+    {
+      "number": 44,
+      "closed_at": "2026-10-03T21:00:45Z",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/issues/44"
+    }
+  ],
+  "commits": [
+    {
+      "sha": "912cf7821d57e86a518137511d26c8f2b23078dc",
+      "committed_at": "2026-10-04T14:25:39Z",
+      "subject": "Add functional requirements for reservation system",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/912cf7821d57e86a518137511d26c8f2b23078dc"
+    },
+    {
+      "sha": "d0e0ffeccb59243034a982559afa37dba411c9e5",
+      "committed_at": "2026-10-04T14:26:31Z",
+      "subject": "Delete Planning_Poker.md",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/d0e0ffeccb59243034a982559afa37dba411c9e5"
+    },
+    {
+      "sha": "dd3f871805d34a5a1baacdb0ac5eab5e643686f0",
+      "committed_at": "2026-10-04T14:26:47Z",
+      "subject": "Delete LZ6_Report.md",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/dd3f871805d34a5a1baacdb0ac5eab5e643686f0"
+    },
+    {
+      "sha": "f6c19949fe7f0073884f012d102f3ce7579ace5d",
+      "committed_at": "2026-10-04T14:41:47Z",
+      "subject": "Add data structure documentation for reservation system",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/f6c19949fe7f0073884f012d102f3ce7579ace5d"
+    },
+    {
+      "sha": "6501b100f3869ef27035742e90154204be07fce3",
+      "committed_at": "2026-10-04T14:42:32Z",
+      "subject": "Add database design documentation",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/6501b100f3869ef27035742e90154204be07fce3"
+    },
+    {
+      "sha": "ba01b397ed9691985feb8034a119c7c404fee63f",
+      "committed_at": "2026-10-04T14:49:21Z",
+      "subject": "Добавить ER-диаграмму базы данных",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/ba01b397ed9691985feb8034a119c7c404fee63f"
+    },
+    {
+      "sha": "cdd3c705505a323147ab7688024d0a43accda136",
+      "committed_at": "2026-10-04T15:39:06Z",
+      "subject": "Create test-cases.md",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/cdd3c705505a323147ab7688024d0a43accda136"
+    },
+    {
+      "sha": "ceb312e12369e300dbc1abe01d94878368388998",
+      "committed_at": "2026-10-04T15:42:04Z",
+      "subject": "Add functional testing results for reservation system",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/ceb312e12369e300dbc1abe01d94878368388998"
+    },
+    {
+      "sha": "e530b89dd59312824be3c4fbdfad10e25faf8301",
+      "committed_at": "2026-10-04T15:48:44Z",
+      "subject": "Add bug report for restaurant reservation system",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/e530b89dd59312824be3c4fbdfad10e25faf8301"
+    },
+    {
+      "sha": "86ed7dc7ac2b8072272f946a2af0810ffdb13cdb",
+      "committed_at": "2026-10-05T09:15:34Z",
+      "subject": "Add files via upload",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/86ed7dc7ac2b8072272f946a2af0810ffdb13cdb"
+    },
+    {
+      "sha": "69f597b1ae575e369a2c9cdd3bfb6876af5b1b01",
+      "committed_at": "2026-10-08T11:26:21Z",
+      "subject": "Update Planning_Poker.md",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/69f597b1ae575e369a2c9cdd3bfb6876af5b1b01"
+    },
+    {
+      "sha": "d335579ff113f1f1ad8b66925edb7a6f99eaa5fe",
+      "committed_at": "2026-10-08T11:28:21Z",
+      "subject": "Update title in Planning_Poker.md",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/d335579ff113f1f1ad8b66925edb7a6f99eaa5fe"
+    },
+    {
+      "sha": "bdb8a6555eb88a50f976e6e257d678d9154d04e5",
+      "committed_at": "2026-10-08T11:28:36Z",
+      "subject": "Fix typo in title of Planning Poker document",
+      "html_url": "https://github.com/shadikonm/restaurant-table-booking-system/commit/bdb8a6555eb88a50f976e6e257d678d9154d04e5"
+    }
+  ]
+}

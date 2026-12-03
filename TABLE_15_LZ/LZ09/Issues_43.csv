@@ -1,0 +1,44 @@
+﻿Issue,Задача,Создана (Астана),Закрыта (Астана),Окно закрытия,"От создания до закрытия, ч",URL
+1,«Реализовать создание бронирования»,2026-09-15T13:07:04+05:00,2026-10-03T00:00:17+05:00,1,418.8869,https://github.com/shadikonm/restaurant-table-booking-system/issues/1
+2,«Исправить двойное бронирование одного столика»,2026-09-15T13:07:26+05:00,2026-10-03T00:00:23+05:00,1,418.8825,https://github.com/shadikonm/restaurant-table-booking-system/issues/2
+3,«Создать тестовые данные»,2026-09-15T13:07:42+05:00,2026-10-04T19:27:15+05:00,2,462.3258,https://github.com/shadikonm/restaurant-table-booking-system/issues/3
+4,«Написать ADR-001»,2026-09-15T13:08:03+05:00,2026-10-03T00:00:29+05:00,1,418.8739,https://github.com/shadikonm/restaurant-table-booking-system/issues/4
+5,Реализовать отображение столиков,2026-09-15T13:14:40+05:00,2026-10-03T00:00:47+05:00,1,418.7686,https://github.com/shadikonm/restaurant-table-booking-system/issues/5
+6,Реализовать проверку доступности столик,2026-09-15T13:14:56+05:00,2026-10-03T00:00:38+05:00,1,418.7617,https://github.com/shadikonm/restaurant-table-booking-system/issues/6
+7,Реализовать выбор даты и времени,2026-09-15T13:15:09+05:00,2026-10-04T19:04:23+05:00,2,461.8206,https://github.com/shadikonm/restaurant-table-booking-system/issues/7
+8,Определить пользователей системы,2026-09-15T13:23:13+05:00,2026-10-03T00:12:13+05:00,1,418.8167,https://github.com/shadikonm/restaurant-table-booking-system/issues/8
+9,Определить основные требования,2026-09-15T13:23:27+05:00,2026-10-04T19:04:37+05:00,2,461.6861,https://github.com/shadikonm/restaurant-table-booking-system/issues/9
+10,Реализовать создание бронирования,2026-09-15T13:23:35+05:00,2026-10-04T19:04:39+05:00,2,461.6844,https://github.com/shadikonm/restaurant-table-booking-system/issues/10
+11,Реализовать отмену бронирования,2026-09-15T13:23:51+05:00,2026-10-04T19:04:42+05:00,2,461.6808,https://github.com/shadikonm/restaurant-table-booking-system/issues/11
+12,Определить функциональные требования,2026-09-15T13:23:51+05:00,2026-10-04T19:27:18+05:00,2,462.0575,https://github.com/shadikonm/restaurant-table-booking-system/issues/12
+13,Определить структуру данных,2026-09-15T13:24:01+05:00,2026-10-04T19:50:08+05:00,2,462.4353,https://github.com/shadikonm/restaurant-table-booking-system/issues/13
+14,Реализовать просмотр бронирований пользователя,2026-09-15T13:24:06+05:00,2026-10-04T19:05:01+05:00,2,461.6819,https://github.com/shadikonm/restaurant-table-booking-system/issues/14
+15,Спроектировать структуру базы данных,2026-09-15T13:24:12+05:00,2026-10-04T19:50:11+05:00,2,462.4331,https://github.com/shadikonm/restaurant-table-booking-system/issues/15
+16,Создать административную часть,2026-09-15T13:24:21+05:00,2026-10-04T19:05:01+05:00,2,461.6778,https://github.com/shadikonm/restaurant-table-booking-system/issues/16
+17,Реализовать просмотр всех бронирований,2026-09-15T13:24:31+05:00,2026-10-04T19:05:06+05:00,2,461.6764,https://github.com/shadikonm/restaurant-table-booking-system/issues/17
+18,Создать ER-диаграмму,2026-09-15T13:24:31+05:00,2026-10-04T19:50:14+05:00,2,462.4286,https://github.com/shadikonm/restaurant-table-booking-system/issues/18
+19,Спроектировать пользовательский интерфейс,2026-09-15T13:24:41+05:00,2026-10-04T19:05:09+05:00,2,461.6744,https://github.com/shadikonm/restaurant-table-booking-system/issues/19
+20,Реализовать управление столиками,2026-09-15T13:24:44+05:00,2026-10-04T20:37:21+05:00,2,463.2103,https://github.com/shadikonm/restaurant-table-booking-system/issues/20
+21,Подготовить тестовые сценарии,2026-09-15T13:24:54+05:00,2026-10-04T20:49:20+05:00,2,463.4072,https://github.com/shadikonm/restaurant-table-booking-system/issues/21
+22,Провести функциональное тестирование,2026-09-15T13:25:06+05:00,2026-10-04T20:49:22+05:00,2,463.4044,https://github.com/shadikonm/restaurant-table-booking-system/issues/22
+23,Исправить найденные ошибки,2026-09-15T13:25:17+05:00,2026-10-04T20:49:24+05:00,2,463.4019,https://github.com/shadikonm/restaurant-table-booking-system/issues/23
+24,Подготовить итоговую документацию,2026-09-15T13:25:26+05:00,2026-11-08T21:44:56+05:00,вне двух недель,1304.325,https://github.com/shadikonm/restaurant-table-booking-system/issues/24
+25,Спроектировать структуру базу данных,2026-09-15T13:26:48+05:00,2026-10-04T19:05:43+05:00,2,461.6486,https://github.com/shadikonm/restaurant-table-booking-system/issues/25
+26,"Как посетитель, я хочу зарегистрироваться, чтобы сохранять и управлять своими бронированиями",2026-09-28T13:50:05+05:00,2026-10-04T02:18:16+05:00,2,132.4697,https://github.com/shadikonm/restaurant-table-booking-system/issues/26
+27,"Как клиент, я хочу просматривать свободные столики, чтобы выбрать подходящий столик для бронирования.",2026-09-28T14:04:04+05:00,2026-10-03T00:14:47+05:00,1,106.1786,https://github.com/shadikonm/restaurant-table-booking-system/issues/27
+28,"Как клиент, я хочу выбрать дату и время, чтобы забронировать столик на удобное для меня время.",2026-09-28T14:07:32+05:00,2026-10-03T00:14:56+05:00,1,106.1233,https://github.com/shadikonm/restaurant-table-booking-system/issues/28
+29,"Как клиент, я хочу забронировать выбранный столик, чтобы гарантировать его наличие на выбранное время.",2026-09-28T14:09:09+05:00,2026-10-03T00:15:03+05:00,1,106.0983,https://github.com/shadikonm/restaurant-table-booking-system/issues/29
+30,"Как клиент, я хочу отменить своё бронирование, чтобы освободить столик, если мои планы изменились.",2026-09-28T14:11:56+05:00,2026-10-04T02:18:24+05:00,2,132.1078,https://github.com/shadikonm/restaurant-table-booking-system/issues/30
+32,"Как клиент, я хочу просматривать свои бронирования, чтобы контролировать запланированные посещения.",2026-09-28T14:13:39+05:00,2026-10-04T02:18:28+05:00,2,132.0803,https://github.com/shadikonm/restaurant-table-booking-system/issues/32
+33,"Как клиент, я хочу получать подтверждение бронирования, чтобы быть уверенным, что столик успешно забронирован.",2026-09-28T14:14:47+05:00,2026-10-04T01:54:00+05:00,2,131.6536,https://github.com/shadikonm/restaurant-table-booking-system/issues/33
+34,"Как посетитель, я хочу указать имя и контакт, чтобы ресторан мог идентифицировать бронь.",2026-09-28T14:18:27+05:00,2026-10-03T00:17:10+05:00,1,105.9786,https://github.com/shadikonm/restaurant-table-booking-system/issues/34
+35,"Как посетитель, я хочу подтвердить бронь, чтобы получить результат бронирования.",2026-09-28T14:19:42+05:00,2026-10-04T01:41:26+05:00,2,131.3622,https://github.com/shadikonm/restaurant-table-booking-system/issues/35
+38,"Как сотрудник, я хочу видеть список броней, чтобы управлять загрузкой столиков.",2026-09-28T14:22:10+05:00,2026-10-03T00:18:18+05:00,1,105.9356,https://github.com/shadikonm/restaurant-table-booking-system/issues/38
+39,"Как сотрудник, я хочу менять статус брони, чтобы отражать её фактическое состояние.",2026-09-28T14:23:06+05:00,2026-10-03T00:18:24+05:00,1,105.9217,https://github.com/shadikonm/restaurant-table-booking-system/issues/39
+40,"Как сотрудник, я хочу добавлять и редактировать столики, чтобы поддерживать актуальную схему зала.",2026-09-28T14:24:02+05:00,2026-10-03T00:18:28+05:00,1,105.9072,https://github.com/shadikonm/restaurant-table-booking-system/issues/40
+42,"Как посетитель, я хочу получать уведомление об отмене, чтобы знать актуальный статус.",2026-09-28T14:25:43+05:00,2026-10-04T01:53:54+05:00,2,131.4697,https://github.com/shadikonm/restaurant-table-booking-system/issues/42
+43,"Как посетитель, я хочу оплатить бронь онлайн, чтобы заранее подтвердить посещение.",2026-09-28T14:26:27+05:00,2026-10-04T19:03:55+05:00,2,148.6244,https://github.com/shadikonm/restaurant-table-booking-system/issues/43
+44,"Как руководитель ресторана, я хочу видеть отчёты по броням, чтобы анализировать загрузку.",2026-09-28T14:29:42+05:00,2026-10-04T02:00:45+05:00,2,131.5175,https://github.com/shadikonm/restaurant-table-booking-system/issues/44
+45,SEC-01: Защитить вход администратора и операции с бронированиями,2026-10-02T22:42:51+05:00,2026-11-04T15:21:25+05:00,вне двух недель,784.6428,https://github.com/shadikonm/restaurant-table-booking-system/issues/45
+46,SEC-02: Опубликовать воспроизводимый код и выполнить проверки безопасности,2026-10-02T22:43:56+05:00,2026-10-15T16:44:49+05:00,вне двух недель,306.0147,https://github.com/shadikonm/restaurant-table-booking-system/issues/46
+47,"SEC-03: Внедрить правила обработки, хранения и удаления данных бронирования",2026-10-02T22:44:43+05:00,2026-11-08T23:13:20+05:00,вне двух недель,888.4769,https://github.com/shadikonm/restaurant-table-booking-system/issues/47

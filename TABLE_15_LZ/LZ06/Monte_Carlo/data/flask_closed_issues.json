@@ -1,0 +1,1102 @@
+{
+  "repository": "pallets/flask",
+  "period_start": "2023-01-02",
+  "period_end": "2023-12-31",
+  "retrieved_at": "2026-10-02",
+  "query": "repo:pallets/flask is:issue is:closed closed:2023-01-02..2023-12-31",
+  "total_count": 156,
+  "items": [
+    {
+      "number": 4786,
+      "title": "Nested blueprint registration causes error when using test-scoped app fixtures",
+      "html_url": "https://github.com/pallets/flask/issues/4786",
+      "closed_at": "2023-02-15T15:07:12Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4834,
+      "title": "Nested blueprints are not respected when mounted on subdomains",
+      "html_url": "https://github.com/pallets/flask/issues/4834",
+      "closed_at": "2023-01-04T21:07:05Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4837,
+      "title": "Celery Background Tasks: Property \"Task\" defined in \"Celery\" is read-only",
+      "html_url": "https://github.com/pallets/flask/issues/4837",
+      "closed_at": "2023-02-10T17:35:46Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4865,
+      "title": "Blueprint static serving ignores the blueprint's subdomain",
+      "html_url": "https://github.com/pallets/flask/issues/4865",
+      "closed_at": "2023-01-07T20:17:39Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4868,
+      "title": "docs should explain the `@setupmethod` behavior",
+      "html_url": "https://github.com/pallets/flask/issues/4868",
+      "closed_at": "2023-02-10T22:57:46Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4905,
+      "title": "Type of SessionMixin underspecified, flask.session.get() fails strict type-check",
+      "html_url": "https://github.com/pallets/flask/issues/4905",
+      "closed_at": "2023-01-05T16:21:58Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4938,
+      "title": "Date HTTP header duplicated on static content",
+      "html_url": "https://github.com/pallets/flask/issues/4938",
+      "closed_at": "2023-01-05T22:00:13Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 4941,
+      "title": "UserWarning: The setup method 'add_url_rule' can no longer be called on the blueprint 'api'. It has already been registered at least once, any changes will not be applied consistently.",
+      "html_url": "https://github.com/pallets/flask/issues/4941",
+      "closed_at": "2023-01-06T10:31:42Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4944,
+      "title": "Blueprint 404 handlers are not invoked for Blueprints with an empty name",
+      "html_url": "https://github.com/pallets/flask/issues/4944",
+      "closed_at": "2023-02-10T19:13:53Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4945,
+      "title": "Switch from `setup.py` to `pyproject.toml`?",
+      "html_url": "https://github.com/pallets/flask/issues/4945",
+      "closed_at": "2023-01-20T21:55:01Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4946,
+      "title": "redirection loop in wsgi middleware and @app.before_request",
+      "html_url": "https://github.com/pallets/flask/issues/4946",
+      "closed_at": "2023-01-18T13:04:56Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4948,
+      "title": "[docs] clarify that Blueprint.before_request is not for all requests",
+      "html_url": "https://github.com/pallets/flask/issues/4948",
+      "closed_at": "2023-02-10T18:42:55Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4950,
+      "title": "Edit README.rst in examples/tutorial",
+      "html_url": "https://github.com/pallets/flask/issues/4950",
+      "closed_at": "2023-01-21T16:47:16Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4954,
+      "title": "Why do docs recommend opening/closing sqlite3 connection for each request?",
+      "html_url": "https://github.com/pallets/flask/issues/4954",
+      "closed_at": "2023-01-26T00:51:46Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4956,
+      "title": "ipv6 address not accessible",
+      "html_url": "https://github.com/pallets/flask/issues/4956",
+      "closed_at": "2023-01-30T14:10:58Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 4962,
+      "title": "Transactional tests",
+      "html_url": "https://github.com/pallets/flask/issues/4962",
+      "closed_at": "2023-02-06T16:51:27Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 4964,
+      "title": "docs show test_request_context data setting request args.",
+      "html_url": "https://github.com/pallets/flask/issues/4964",
+      "closed_at": "2023-02-10T18:53:39Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4965,
+      "title": "Support using GitHub Codespaces by adding a devcontainer",
+      "html_url": "https://github.com/pallets/flask/issues/4965",
+      "closed_at": "2023-04-13T17:03:51Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4976,
+      "title": "mypy 1.0 no longer accepts flask.Response as redirect type",
+      "html_url": "https://github.com/pallets/flask/issues/4976",
+      "closed_at": "2023-02-15T15:01:16Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4977,
+      "title": "before_first_request and url_for",
+      "html_url": "https://github.com/pallets/flask/issues/4977",
+      "closed_at": "2023-02-14T21:05:05Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4979,
+      "title": "url_for() add support for explicit query params",
+      "html_url": "https://github.com/pallets/flask/issues/4979",
+      "closed_at": "2023-02-15T17:18:44Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 4981,
+      "title": "logout on Flaskr does not go back to login screen",
+      "html_url": "https://github.com/pallets/flask/issues/4981",
+      "closed_at": "2023-02-16T05:13:43Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4982,
+      "title": "testing breaks when using .env",
+      "html_url": "https://github.com/pallets/flask/issues/4982",
+      "closed_at": "2023-02-16T16:32:58Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 4984,
+      "title": "TLS version (and/or cipher suite) negotiation appears to be broken with TLS 1.3 (discovered via Chromium GREASE).",
+      "html_url": "https://github.com/pallets/flask/issues/4984",
+      "closed_at": "2023-02-16T18:07:24Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4986,
+      "title": "Tutorial Documentation Issue with --debug",
+      "html_url": "https://github.com/pallets/flask/issues/4986",
+      "closed_at": "2023-02-16T23:04:18Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 4988,
+      "title": "Single quotes added to ENV VARS on reload",
+      "html_url": "https://github.com/pallets/flask/issues/4988",
+      "closed_at": "2023-02-17T23:42:36Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4989,
+      "title": "Add a file mode parameter to flask.Config.from_file()",
+      "html_url": "https://github.com/pallets/flask/issues/4989",
+      "closed_at": "2023-02-23T19:13:19Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4990,
+      "title": "app.test_client is not thread-safe",
+      "html_url": "https://github.com/pallets/flask/issues/4990",
+      "closed_at": "2023-02-21T14:19:36Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4991,
+      "title": "Issues with flask Blueprint",
+      "html_url": "https://github.com/pallets/flask/issues/4991",
+      "closed_at": "2023-02-21T14:11:25Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4993,
+      "title": "remove `locked_cached_property`",
+      "html_url": "https://github.com/pallets/flask/issues/4993",
+      "closed_at": "2023-02-23T18:59:30Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 4994,
+      "title": "route decorator compatibility with MethodView",
+      "html_url": "https://github.com/pallets/flask/issues/4994",
+      "closed_at": "2023-02-23T13:47:24Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5001,
+      "title": "redirect is annotated to return a werkzeug type",
+      "html_url": "https://github.com/pallets/flask/issues/5001",
+      "closed_at": "2023-02-24T21:53:37Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5004,
+      "title": "Flask routes to return domain/sub-domains information",
+      "html_url": "https://github.com/pallets/flask/issues/5004",
+      "closed_at": "2023-04-14T16:45:22Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5007,
+      "title": "Allow specifying reloader_type=stat via flask CLI",
+      "html_url": "https://github.com/pallets/flask/issues/5007",
+      "closed_at": "2023-03-01T21:33:54Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5010,
+      "title": "Require a non-empty name for Blueprints",
+      "html_url": "https://github.com/pallets/flask/issues/5010",
+      "closed_at": "2023-03-11T16:34:57Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5011,
+      "title": "On DEBUG mode my functions is called twice instead of once",
+      "html_url": "https://github.com/pallets/flask/issues/5011",
+      "closed_at": "2023-03-04T16:01:44Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5013,
+      "title": "On Debug Mode my function is called twice",
+      "html_url": "https://github.com/pallets/flask/issues/5013",
+      "closed_at": "2023-03-04T16:05:01Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5021,
+      "title": "Update Flask to work with Werkzeug 2.2.3 due to open CVE",
+      "html_url": "https://github.com/pallets/flask/issues/5021",
+      "closed_at": "2023-03-09T19:59:55Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5023,
+      "title": "send_file wont accept filenames with comma",
+      "html_url": "https://github.com/pallets/flask/issues/5023",
+      "closed_at": "2023-03-10T15:33:28Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5028,
+      "title": "Missing parentheses in docs example",
+      "html_url": "https://github.com/pallets/flask/issues/5028",
+      "closed_at": "2023-04-12T20:29:14Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5031,
+      "title": "URL Hack?",
+      "html_url": "https://github.com/pallets/flask/issues/5031",
+      "closed_at": "2023-03-27T18:14:26Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5032,
+      "title": "request json have not parsed correct?",
+      "html_url": "https://github.com/pallets/flask/issues/5032",
+      "closed_at": "2023-03-24T12:35:20Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5035,
+      "title": "\"Blueprint\" has no attribute \"register_blueprint\" mypy typing error",
+      "html_url": "https://github.com/pallets/flask/issues/5035",
+      "closed_at": "2023-03-31T13:22:32Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5043,
+      "title": "custom error message in `flask.abort(404, description=\"msg\")` not emitted in response",
+      "html_url": "https://github.com/pallets/flask/issues/5043",
+      "closed_at": "2023-04-05T16:18:10Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5046,
+      "title": "docs: Mention the passthrough_errors option in the External Debuggers section",
+      "html_url": "https://github.com/pallets/flask/issues/5046",
+      "closed_at": "2023-04-15T18:57:51Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5047,
+      "title": "Grammar error in README",
+      "html_url": "https://github.com/pallets/flask/issues/5047",
+      "closed_at": "2023-04-09T13:10:06Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5050,
+      "title": "Tox -min env doesn't actually test min dependencies",
+      "html_url": "https://github.com/pallets/flask/issues/5050",
+      "closed_at": "2023-04-15T19:27:33Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5051,
+      "title": "refactor session cookie domain handling",
+      "html_url": "https://github.com/pallets/flask/issues/5051",
+      "closed_at": "2023-04-12T20:10:36Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5052,
+      "title": "App.json_provider_class has no effect is defined after app creation",
+      "html_url": "https://github.com/pallets/flask/issues/5052",
+      "closed_at": "2023-04-12T17:15:19Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5055,
+      "title": "Docs: chat assistant",
+      "html_url": "https://github.com/pallets/flask/issues/5055",
+      "closed_at": "2023-04-12T19:58:29Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5056,
+      "title": "make blinker a required dependency",
+      "html_url": "https://github.com/pallets/flask/issues/5056",
+      "closed_at": "2023-04-13T14:51:13Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5060,
+      "title": "Allow to not trim prefixes on Config.from_prefixed_env",
+      "html_url": "https://github.com/pallets/flask/issues/5060",
+      "closed_at": "2023-04-14T16:23:21Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5062,
+      "title": "CONTRIBUTING: Change from venv name \"env\" to \".venv\" for Windows as well?",
+      "html_url": "https://github.com/pallets/flask/issues/5062",
+      "closed_at": "2023-04-15T14:39:46Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5069,
+      "title": "Unit testing a delete endpoint causes ValueError: Invalid location argument: args",
+      "html_url": "https://github.com/pallets/flask/issues/5069",
+      "closed_at": "2023-04-17T12:56:47Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5070,
+      "title": "pip install flask-sqlalchemy  Fails",
+      "html_url": "https://github.com/pallets/flask/issues/5070",
+      "closed_at": "2023-04-17T15:49:10Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5076,
+      "title": "Auto-reload triggered on file read",
+      "html_url": "https://github.com/pallets/flask/issues/5076",
+      "closed_at": "2023-04-21T11:35:45Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5084,
+      "title": "Cannot import Markup from flask",
+      "html_url": "https://github.com/pallets/flask/issues/5084",
+      "closed_at": "2023-04-25T20:06:30Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5087,
+      "title": "ImportError: cannot import name 'Markup' from 'flask'",
+      "html_url": "https://github.com/pallets/flask/issues/5087",
+      "closed_at": "2023-04-25T21:13:51Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5088,
+      "title": "ImportError: cannot import name 'Markup' from 'flask'",
+      "html_url": "https://github.com/pallets/flask/issues/5088",
+      "closed_at": "2023-04-25T21:38:11Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5089,
+      "title": "python3.7 flask2.2.3 webapi can be connected by Postman and browser but not c# Net6 HttpClient.PostAsync",
+      "html_url": "https://github.com/pallets/flask/issues/5089",
+      "closed_at": "2023-04-26T03:36:57Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5094,
+      "title": "module  'flask.json' has no attribute 'JSONEncoder'",
+      "html_url": "https://github.com/pallets/flask/issues/5094",
+      "closed_at": "2023-04-26T16:22:33Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5096,
+      "title": "Blueprint route changes mimetype from 'multipart/form-data' to 'application/x-www-form-urlencoded'",
+      "html_url": "https://github.com/pallets/flask/issues/5096",
+      "closed_at": "2023-04-27T13:01:18Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5103,
+      "title": "Cookie Expiry not working with Werkzeug upgrade",
+      "html_url": "https://github.com/pallets/flask/issues/5103",
+      "closed_at": "2023-05-01T17:12:15Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5107,
+      "title": "`session_transaction` fails because it's calling `_update_cookies_from_response` with missing arg `headers`",
+      "html_url": "https://github.com/pallets/flask/issues/5107",
+      "closed_at": "2023-05-02T14:13:07Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5113,
+      "title": "Uploading a file adds blank line at top of the file.",
+      "html_url": "https://github.com/pallets/flask/issues/5113",
+      "closed_at": "2023-05-04T12:47:40Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5116,
+      "title": "A Mojo compatible version of Flask",
+      "html_url": "https://github.com/pallets/flask/issues/5116",
+      "closed_at": "2023-05-05T12:58:58Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5117,
+      "title": "`config.from_file` can't read arbitrary toml structures",
+      "html_url": "https://github.com/pallets/flask/issues/5117",
+      "closed_at": "2023-05-07T20:58:06Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5118,
+      "title": "Cyclomatic complexity improvements",
+      "html_url": "https://github.com/pallets/flask/issues/5118",
+      "closed_at": "2023-05-07T14:36:54Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5119,
+      "title": "Flask 2.3.2 is not compatible with Flassger",
+      "html_url": "https://github.com/pallets/flask/issues/5119",
+      "closed_at": "2023-05-09T10:06:20Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5123,
+      "title": "AttributeError: 'Flask' object has no attribute 'before_first_request'",
+      "html_url": "https://github.com/pallets/flask/issues/5123",
+      "closed_at": "2023-05-12T11:03:11Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5131,
+      "title": "After switching to latest flask, app timeouts on some requests",
+      "html_url": "https://github.com/pallets/flask/issues/5131",
+      "closed_at": "2023-05-17T14:38:36Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5133,
+      "title": "Accept the same arguments as dict constructor for template rendering functions",
+      "html_url": "https://github.com/pallets/flask/issues/5133",
+      "closed_at": "2023-05-18T14:12:11Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5135,
+      "title": "Wrong syntax in JavaScript patterns documentation",
+      "html_url": "https://github.com/pallets/flask/issues/5135",
+      "closed_at": "2023-05-18T12:35:39Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5138,
+      "title": "Unexpected HTML in JSON",
+      "html_url": "https://github.com/pallets/flask/issues/5138",
+      "closed_at": "2023-05-24T18:16:14Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5139,
+      "title": "config from datafile docs",
+      "html_url": "https://github.com/pallets/flask/issues/5139",
+      "closed_at": "2023-05-24T18:18:22Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5146,
+      "title": "Python3.12.0b1 test_max_cookie_size error",
+      "html_url": "https://github.com/pallets/flask/issues/5146",
+      "closed_at": "2023-05-29T06:30:30Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5155,
+      "title": "FLASK_APP is unavailable when FlaskGroup is not used",
+      "html_url": "https://github.com/pallets/flask/issues/5155",
+      "closed_at": "2023-06-07T15:55:02Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5160,
+      "title": "Switch to importlib breaks scripts with `app.run()`",
+      "html_url": "https://github.com/pallets/flask/issues/5160",
+      "closed_at": "2023-06-09T16:39:05Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5164,
+      "title": "Config.from_file() feeds descriptor, not string to tomllib.loads()",
+      "html_url": "https://github.com/pallets/flask/issues/5164",
+      "closed_at": "2023-06-14T03:29:59Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5165,
+      "title": "Blueprint before_app_first_request vs record_once usage discrepancy",
+      "html_url": "https://github.com/pallets/flask/issues/5165",
+      "closed_at": "2023-06-15T16:42:46Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5168,
+      "title": "Flask not handling POST data in some circumstances",
+      "html_url": "https://github.com/pallets/flask/issues/5168",
+      "closed_at": "2023-06-20T20:32:57Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5169,
+      "title": "usage of sqlalchemy in patterns documentation",
+      "html_url": "https://github.com/pallets/flask/issues/5169",
+      "closed_at": "2023-06-21T16:32:49Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5172,
+      "title": "make_response(…) won't accept a MappingProxyType object as a view's return-value",
+      "html_url": "https://github.com/pallets/flask/issues/5172",
+      "closed_at": "2023-06-23T00:03:03Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5174,
+      "title": "Seemingly Flask \"cached\" HTML page never loads updated version -- not using Flask Cache (or any cache)",
+      "html_url": "https://github.com/pallets/flask/issues/5174",
+      "closed_at": "2023-06-27T02:35:54Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5181,
+      "title": "Uberweb: An idea for flask web-app generator",
+      "html_url": "https://github.com/pallets/flask/issues/5181",
+      "closed_at": "2023-06-30T13:13:39Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5190,
+      "title": "Confusing usage of `app.json_provider_class` and `app.json`",
+      "html_url": "https://github.com/pallets/flask/issues/5190",
+      "closed_at": "2023-07-05T12:47:50Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5192,
+      "title": "Flask server doesn't reload when templates modifies",
+      "html_url": "https://github.com/pallets/flask/issues/5192",
+      "closed_at": "2023-07-06T16:04:29Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5193,
+      "title": "flask don't reload if a filename is changed.",
+      "html_url": "https://github.com/pallets/flask/issues/5193",
+      "closed_at": "2023-07-07T12:55:31Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5197,
+      "title": "Running tox -e style with docker causes \"An error has occurred: FatalError: git failed. Is it installed, and are you in a Git repository directory?\"",
+      "html_url": "https://github.com/pallets/flask/issues/5197",
+      "closed_at": "2023-07-15T23:07:54Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5199,
+      "title": "class-based endpoints do not accept positional arguments",
+      "html_url": "https://github.com/pallets/flask/issues/5199",
+      "closed_at": "2023-08-02T13:30:46Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5201,
+      "title": "Wrong Behavior in Blueprints",
+      "html_url": "https://github.com/pallets/flask/issues/5201",
+      "closed_at": "2023-07-16T16:19:22Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5203,
+      "title": "Give possibility to change the MAX_FORM_PARTS of werkzeug",
+      "html_url": "https://github.com/pallets/flask/issues/5203",
+      "closed_at": "2023-07-17T08:59:23Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5206,
+      "title": "Non-string anchors no longer work",
+      "html_url": "https://github.com/pallets/flask/issues/5206",
+      "closed_at": "2023-07-18T13:29:03Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5209,
+      "title": "After initialization/before run hook",
+      "html_url": "https://github.com/pallets/flask/issues/5209",
+      "closed_at": "2023-07-24T12:47:45Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5214,
+      "title": "Application Dispatching Docs Reference Removed `werkzeug` Function",
+      "html_url": "https://github.com/pallets/flask/issues/5214",
+      "closed_at": "2023-08-16T21:29:49Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5218,
+      "title": "Resource leaking in http-stream-request",
+      "html_url": "https://github.com/pallets/flask/issues/5218",
+      "closed_at": "2023-08-13T19:21:56Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5219,
+      "title": "flask debug (auto reload) feature not working",
+      "html_url": "https://github.com/pallets/flask/issues/5219",
+      "closed_at": "2023-08-15T07:45:31Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5221,
+      "title": "flask out of memory",
+      "html_url": "https://github.com/pallets/flask/issues/5221",
+      "closed_at": "2023-08-15T11:39:03Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5230,
+      "title": "deprecate `__version__`",
+      "html_url": "https://github.com/pallets/flask/issues/5230",
+      "closed_at": "2023-08-29T13:10:00Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5233,
+      "title": "Wrong request's 'Host' Header Value Due to Duplicate Server Names in' X-Forwarded-Server' Header",
+      "html_url": "https://github.com/pallets/flask/issues/5233",
+      "closed_at": "2023-08-22T08:33:51Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5235,
+      "title": "Documentation inconsistency",
+      "html_url": "https://github.com/pallets/flask/issues/5235",
+      "closed_at": "2023-08-24T17:36:43Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5239,
+      "title": "Boolean return value should result in JSON response",
+      "html_url": "https://github.com/pallets/flask/issues/5239",
+      "closed_at": "2023-08-27T14:29:44Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5240,
+      "title": "cannot install `dependencies = [ \"flask>=2.3.2\", ]` in toml file ",
+      "html_url": "https://github.com/pallets/flask/issues/5240",
+      "closed_at": "2023-08-28T19:35:34Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5241,
+      "title": "Separated frontend and backend",
+      "html_url": "https://github.com/pallets/flask/issues/5241",
+      "closed_at": "2023-08-29T03:00:08Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5243,
+      "title": "Jinja2 Templating render_block to support HTMX",
+      "html_url": "https://github.com/pallets/flask/issues/5243",
+      "closed_at": "2023-08-30T14:02:24Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5245,
+      "title": "NameError: name 'Response' is not defined",
+      "html_url": "https://github.com/pallets/flask/issues/5245",
+      "closed_at": "2023-08-31T07:47:24Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5249,
+      "title": "SO_REUSEADDR set server",
+      "html_url": "https://github.com/pallets/flask/issues/5249",
+      "closed_at": "2023-09-03T14:00:03Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5252,
+      "title": "when use copy_current_request_context and ThreadPoolExecutor, I got error.",
+      "html_url": "https://github.com/pallets/flask/issues/5252",
+      "closed_at": "2023-09-12T17:52:30Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5253,
+      "title": "Problems with using flask as dependency for other libraries",
+      "html_url": "https://github.com/pallets/flask/issues/5253",
+      "closed_at": "2023-09-12T17:51:11Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5255,
+      "title": "Add passthrough_errors to flask run options",
+      "html_url": "https://github.com/pallets/flask/issues/5255",
+      "closed_at": "2023-09-14T14:13:33Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5256,
+      "title": "AsyncToSync error with Flask Async, Gunicorn and Gevent",
+      "html_url": "https://github.com/pallets/flask/issues/5256",
+      "closed_at": "2023-09-14T23:15:08Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5258,
+      "title": "TypeError: Flask.url_for() got multiple values for argument 'self'",
+      "html_url": "https://github.com/pallets/flask/issues/5258",
+      "closed_at": "2023-09-30T14:25:32Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5259,
+      "title": "Blueprints and import into gunicorn.conf.py results in gunicorn reload bug",
+      "html_url": "https://github.com/pallets/flask/issues/5259",
+      "closed_at": "2023-09-20T17:41:38Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5263,
+      "title": "Bug in Flask docs",
+      "html_url": "https://github.com/pallets/flask/issues/5263",
+      "closed_at": "2023-10-06T23:37:43Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5266,
+      "title": "Flask subdomain parameter doesn't work at version 2.3.3",
+      "html_url": "https://github.com/pallets/flask/issues/5266",
+      "closed_at": "2023-09-26T19:00:52Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5268,
+      "title": "When was 'Blueprint.before_app_first_request' deprecated and what replaces it?",
+      "html_url": "https://github.com/pallets/flask/issues/5268",
+      "closed_at": "2023-09-29T23:22:18Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5269,
+      "title": "FYI, bad documentation link",
+      "html_url": "https://github.com/pallets/flask/issues/5269",
+      "closed_at": "2023-09-30T16:16:32Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5275,
+      "title": "Pallets",
+      "html_url": "https://github.com/pallets/flask/issues/5275",
+      "closed_at": "2023-10-02T07:32:34Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5278,
+      "title": "Got error using flak Flask==2.0.2",
+      "html_url": "https://github.com/pallets/flask/issues/5278",
+      "closed_at": "2023-10-02T23:52:36Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5279,
+      "title": "Issue with Werkzeug bump",
+      "html_url": "https://github.com/pallets/flask/issues/5279",
+      "closed_at": "2023-10-03T04:06:25Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5280,
+      "title": "work around for getting _request_ctx_stack.top",
+      "html_url": "https://github.com/pallets/flask/issues/5280",
+      "closed_at": "2023-10-03T08:56:58Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5282,
+      "title": "Import error in Flask version 3.0.0",
+      "html_url": "https://github.com/pallets/flask/issues/5282",
+      "closed_at": "2023-10-03T14:22:01Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5283,
+      "title": "About Stream with context not work on IIS ",
+      "html_url": "https://github.com/pallets/flask/issues/5283",
+      "closed_at": "2023-10-04T04:21:06Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5285,
+      "title": "Flask setup.py should use \"Werkzeug ~= 2.2.2\" instead of \"Werkzeug >= 2.2.2\"",
+      "html_url": "https://github.com/pallets/flask/issues/5285",
+      "closed_at": "2023-10-04T19:34:12Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5286,
+      "title": "url_for() does not percent encode /",
+      "html_url": "https://github.com/pallets/flask/issues/5286",
+      "closed_at": "2023-10-04T22:35:02Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5288,
+      "title": "Refactoring and improving documentation in tox.ini",
+      "html_url": "https://github.com/pallets/flask/issues/5288",
+      "closed_at": "2023-10-05T20:02:42Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5296,
+      "title": "jinja2.exceptions.TemplateNotFound",
+      "html_url": "https://github.com/pallets/flask/issues/5296",
+      "closed_at": "2023-10-12T18:08:05Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5298,
+      "title": "Pip",
+      "html_url": "https://github.com/pallets/flask/issues/5298",
+      "closed_at": "2023-10-12T21:32:41Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5301,
+      "title": "request.is_secure, Azure and X-ARR-SSL",
+      "html_url": "https://github.com/pallets/flask/issues/5301",
+      "closed_at": "2023-10-19T10:33:05Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5304,
+      "title": "Getting a permanent redirect instead of executing the function on a URL with variables",
+      "html_url": "https://github.com/pallets/flask/issues/5304",
+      "closed_at": "2023-10-21T18:50:30Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5305,
+      "title": "Streaming data to multiple clients",
+      "html_url": "https://github.com/pallets/flask/issues/5305",
+      "closed_at": "2023-10-21T18:50:14Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5307,
+      "title": "running Thread object cause twice running",
+      "html_url": "https://github.com/pallets/flask/issues/5307",
+      "closed_at": "2023-10-23T08:07:56Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5308,
+      "title": "Deprecated link for ProxyFix via Sphinx",
+      "html_url": "https://github.com/pallets/flask/issues/5308",
+      "closed_at": "2023-10-24T14:12:20Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5310,
+      "title": "Change color of output",
+      "html_url": "https://github.com/pallets/flask/issues/5310",
+      "closed_at": "2023-10-27T13:52:14Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5312,
+      "title": "Docs: outdated link to Hypercorn in asgi.rst",
+      "html_url": "https://github.com/pallets/flask/issues/5312",
+      "closed_at": "2023-10-28T15:42:55Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5314,
+      "title": "Typo in docs/tutorial/factory",
+      "html_url": "https://github.com/pallets/flask/issues/5314",
+      "closed_at": "2023-10-31T13:50:04Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5319,
+      "title": "Auto-redirects breaks the connection",
+      "html_url": "https://github.com/pallets/flask/issues/5319",
+      "closed_at": "2023-11-03T14:32:05Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5320,
+      "title": "flask.send_file() with Pylance in strict mode shows reportUnknownMemberType",
+      "html_url": "https://github.com/pallets/flask/issues/5320",
+      "closed_at": "2023-11-15T20:59:36Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5328,
+      "title": "Can we  create a database that  collect just integers",
+      "html_url": "https://github.com/pallets/flask/issues/5328",
+      "closed_at": "2023-11-08T17:01:17Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5337,
+      "title": "Incompatible return value type: got \"werkzeug.wrappers.response.Response\", expected \"flask.wrappers.Response\"",
+      "html_url": "https://github.com/pallets/flask/issues/5337",
+      "closed_at": "2023-12-13T23:47:09Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5341,
+      "title": "Add OpenAPI functionality ",
+      "html_url": "https://github.com/pallets/flask/issues/5341",
+      "closed_at": "2023-11-24T14:26:47Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5342,
+      "title": "The double quote is missing in the string",
+      "html_url": "https://github.com/pallets/flask/issues/5342",
+      "closed_at": "2023-12-13T23:06:57Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5345,
+      "title": "Code style inconsistency",
+      "html_url": "https://github.com/pallets/flask/issues/5345",
+      "closed_at": "2023-11-26T14:18:28Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5347,
+      "title": " cannot import name '_request_ctx_stack' from 'flask'",
+      "html_url": "https://github.com/pallets/flask/issues/5347",
+      "closed_at": "2023-11-27T11:53:39Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5348,
+      "title": "flask -A flaskr init-db Error: Could not import 'flaskr.flaskr'.  Usage: flask [OPTIONS] COMMAND [ARGS]... Try 'flask --help' for help.  Error: No such command 'init-db'.",
+      "html_url": "https://github.com/pallets/flask/issues/5348",
+      "closed_at": "2023-11-27T14:39:45Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5353,
+      "title": "Cannot import Markup from flask (v3.0.0) ",
+      "html_url": "https://github.com/pallets/flask/issues/5353",
+      "closed_at": "2023-12-04T18:07:20Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5356,
+      "title": "jsonify does not support integer keys",
+      "html_url": "https://github.com/pallets/flask/issues/5356",
+      "closed_at": "2023-12-06T14:55:56Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5359,
+      "title": "Tutorial Database code doesn't work",
+      "html_url": "https://github.com/pallets/flask/issues/5359",
+      "closed_at": "2023-12-08T04:44:09Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5361,
+      "title": "JavaScript .js file content type default is text/javascript but could be application/javascript",
+      "html_url": "https://github.com/pallets/flask/issues/5361",
+      "closed_at": "2023-12-11T13:42:49Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5362,
+      "title": "Can't run tests without installing it",
+      "html_url": "https://github.com/pallets/flask/issues/5362",
+      "closed_at": "2023-12-11T17:39:08Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5363,
+      "title": "cli::ScriptInfo in versions >2.2.0 does not read FLASK_APP environment variable when invoked from command line",
+      "html_url": "https://github.com/pallets/flask/issues/5363",
+      "closed_at": "2023-12-13T01:22:39Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5364,
+      "title": "Getting Error - TemplateNotFound(template)",
+      "html_url": "https://github.com/pallets/flask/issues/5364",
+      "closed_at": "2023-12-18T00:01:57Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5366,
+      "title": "GPU performance issues of flask framework",
+      "html_url": "https://github.com/pallets/flask/issues/5366",
+      "closed_at": "2023-12-22T01:55:38Z",
+      "state_reason": "completed"
+    },
+    {
+      "number": 5368,
+      "title": "Application Setup Tutorial doesn't work",
+      "html_url": "https://github.com/pallets/flask/issues/5368",
+      "closed_at": "2023-12-23T20:38:22Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5371,
+      "title": "Edit required in documentation: https://flask.palletsprojects.com/en/3.0.x/patterns/javascript/ #Replacing Content",
+      "html_url": "https://github.com/pallets/flask/issues/5371",
+      "closed_at": "2023-12-29T04:38:13Z",
+      "state_reason": "not_planned"
+    },
+    {
+      "number": 5372,
+      "title": "I'm seeing \"GET /socket.io/?EIO=3&transport=polling&t=OozzqO3 HTTP/1.1\" 404 errors running a simple flask app",
+      "html_url": "https://github.com/pallets/flask/issues/5372",
+      "closed_at": "2023-12-31T04:11:31Z",
+      "state_reason": "not_planned"
+    }
+  ]
+}
